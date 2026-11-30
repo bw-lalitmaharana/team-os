@@ -1859,3 +1859,13 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Automation for Jira
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1874127273055688357
 - **Summary:** The Phase 2 epic ENG-83323 (Conversation Intelligence expansion) grew from 62 to 67 story points. Scope keeps rising (it was 59 on 25 Nov).
+
+### 2026-11-30 — slack
+- **Who:** Anirudh Atole
+- **Where:** https://betterworks.slack.com/archives/D0BSA2Q57TM/p1796024065656409
+- **Summary:** Anirudh asked Lalit in a DM to do product acceptance on ENG-88232 (SPIKE: Google Meet Transcript Support) and ENG-89048 (missing calendar/Zoom icon bug). The nudge bot shows ENG-88232 has been waiting 22 working days.
+
+### 2026-11-30 — gmail
+- **Who:** Anirudh Atole (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882813552846277787
+- **Summary:** Anirudh moved ENG-91601 (Teams transcripts: call the Teams provider from meetings-api) from Draft to On Hold and then to In Progress. It is the downstream half of ENG-91600, which is in Code Review.

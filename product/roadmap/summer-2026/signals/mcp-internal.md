@@ -961,3 +961,13 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** JIRA Nudge Bot
 - **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1795752050408839
 - **Summary:** Meetings MCP is still stuck in review: ENG-89256 (tiers / DISABLED_TOOLS) is In Progress, and 13 items are in Code Review, almost all Paul Agustin's. These include ENG-89257 (AI provenance logging), ENG-91094 `meetings_get_meeting`, ENG-89248 `meetings_list_meetings`, ENG-90011 (OpenAPI 3 spec) and the Phase 1/2 prompts, most of them waiting 12 working days. Meetings items needing attention rose from 24 to 26.
+
+### 2026-11-30 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1796011232649669
+- **Summary:** Meetings MCP has not moved since 11-27. ENG-89256 (tiers / DISABLED_TOOLS) is still In Progress, and about 13 Paul Agustin items are still in Code Review after 13 working days, including ENG-89257, ENG-91094, ENG-89248, ENG-91092, ENG-89261 and ENG-90011. ENG-89251 has also been added (`meetings_manage_meeting_item`). Meetings items needing attention are steady at 26.
+
+### 2026-11-30 — gmail
+- **Who:** Automation for Jira
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882186934336462049
+- **Summary:** ENG-89993 (NextGen Feedback, MCP Tools & Prompts for Feedback) went from 4 to 7 story points, so the Feedback MCP scope is growing.

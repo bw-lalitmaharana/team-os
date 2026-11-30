@@ -646,3 +646,8 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** Harikrishnan S
 - **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1795686992596309?thread_ts=1795602017.608219&cid=C0BF3S95Y04
 - **Summary:** Across 40 demo jobs, curated job skills were 91% accurate and Danish's AI-enriched skills were 69%. The AI version missed a named core skill in 38 of 40 jobs and produced 24 clearly wrong skills and 57 duplicates. The recommendation is to use curated skills for the demo catalog.
+
+### 2026-11-30 — slack
+- **Who:** Nitish Devadiga
+- **Where:** https://betterworks.slack.com/archives/C0B54QF5GR2/p1796044192503999
+- **Summary:** Nitish asked Jason Zhang, Sagar and Hemant to review the llm-engine PRs for AI skill enrichment: #755 (main), #772 (prompt registry DB, stacked on #755) and #773 (in-memory test DB fix). Sagar's first review round has been addressed. Note that the 11-26 benchmark recommended curated skills over AI-enriched ones for the demo catalog.
