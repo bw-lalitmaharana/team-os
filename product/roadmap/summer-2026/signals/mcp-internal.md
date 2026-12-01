@@ -971,3 +971,33 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Automation for Jira
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882186934336462049
 - **Summary:** ENG-89993 (NextGen Feedback, MCP Tools & Prompts for Feedback) went from 4 to 7 story points, so the Feedback MCP scope is growing.
+
+### 2026-12-01 — slack
+- **Who:** Emad Ahmed
+- **Where:** https://betterworks.slack.com/archives/C033TEH2T/p1796121774159799?thread_ts=1796121774.159799&cid=C033TEH2T
+- **Summary:** A customer won't use MCP while it is in Beta, and Emad asked when the Beta ends and whether that is Winter 2026. The BetterBrain bot found no exit date (the app is still registered as "Betterworks MCP Beta") and passed the question to Nellie. This is a GA-timing gap.
+
+### 2026-12-01 — slack
+- **Who:** Bruce Walcroft / Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0AD587F3RA/p1796059350664999?thread_ts=1796059350.664999&cid=C0AD587F3RA
+- **Summary:** The ChatGPT MCP connector on Pluto won't read goals or write them back. Nellie saw that `goals_update_goal` isn't exposed and asked Asa whether Pluto got the 4 Nov connector update along with Champagne and Orchard.
+
+### 2026-12-01 — slack
+- **Who:** Victor Chen
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796052559784849?thread_ts=1795467876.793519&cid=C01GYVBME90
+- **Summary:** A CI job failure is blocking the goals-api release to Rainforest, and Victor asked JB and Nellie to merge first. 3 PRs are still open for `goals_manage_goal` and `goals_manage_comment` (1 in goals-api, 2 in public-api-mcp).
+
+### 2026-12-01 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1796097655105449
+- **Summary:** Meetings items needing attention dropped from 26 to 21. Meetings MCP is still stalled: ENG-89256 has been In Progress for 14 working days, and about 13 Paul Agustin items are in Code Review, now at 14 working days.
+
+### 2026-12-01 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1881579486470092016
+- **Summary:** Eden carried ENG-89996 (Recognition MCP, `recognition_manage_recognition`) into Sprint 300. This is its third sprint, after 298 and 299.
+
+### 2026-12-01 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882206151225053918
+- **Summary:** Eden carried ENG-91443 (Recognition MCP, `recognition_list_hashtags`) over into Sprint 300.

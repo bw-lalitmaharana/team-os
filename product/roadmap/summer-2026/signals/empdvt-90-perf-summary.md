@@ -333,3 +333,8 @@ Bhavesh clarified the over-word-limit ticket doesn't need retries — instead pr
 - **Who:** Orphan Record Check bot
 - **Where:** https://betterworks.slack.com/archives/C0B8QJE1BM2/p1796009953458379
 - **Summary:** There are still 2 Performance Summary orphans (the same request and `summary_id`). This is the eleventh day in a row, and nobody has picked it up.
+
+### 2026-12-01 — slack
+- **Who:** Orphan Record Check bot
+- **Where:** https://betterworks.slack.com/archives/C0B8QJE1BM2/p1796096745508789
+- **Summary:** The same 2 Performance Summary orphans are still in Rainforest dsml (request `fe5ec83d-…` points to missing `summary_id` `cdac2843-…`). This is the twelfth day in a row, and nobody has picked it up.

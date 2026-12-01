@@ -1869,3 +1869,23 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Anirudh Atole (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882813552846277787
 - **Summary:** Anirudh moved ENG-91601 (Teams transcripts: call the Teams provider from meetings-api) from Draft to On Hold and then to In Progress. It is the downstream half of ENG-91600, which is in Code Review.
+
+### 2026-12-01 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882813575216937660
+- **Summary:** Eden carried ENG-91600 (Teams transcript provider in authn-proxy) over into Sprint 300. It is still not merged, and Anirudh is on PTO 2–4 Dec.
+
+### 2026-12-01 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882813552846277787
+- **Summary:** Eden carried ENG-91601 (call the Teams provider from meetings-api) over into Sprint 300, along with its upstream ENG-91600.
+
+### 2026-12-01 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882981233480618986
+- **Summary:** Eden carried ENG-86326 (extract developmental signals from meeting transcripts) into Sprint 300. This is its third sprint, after 296 and 299.
+
+### 2026-12-01 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1880791610923687514
+- **Summary:** Eden carried ENG-89633 (reconcile meetings with the available transcripts for edge cases) into Sprint 300. This is its third sprint, after 298 and 299.

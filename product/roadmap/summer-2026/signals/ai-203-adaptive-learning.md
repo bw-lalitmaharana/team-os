@@ -651,3 +651,18 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** Nitish Devadiga
 - **Where:** https://betterworks.slack.com/archives/C0B54QF5GR2/p1796044192503999
 - **Summary:** Nitish asked Jason Zhang, Sagar and Hemant to review the llm-engine PRs for AI skill enrichment: #755 (main), #772 (prompt registry DB, stacked on #755) and #773 (in-memory test DB fix). Sagar's first review round has been addressed. Note that the 11-26 benchmark recommended curated skills over AI-enriched ones for the demo catalog.
+
+### 2026-12-01 — slack
+- **Who:** Danish Sharma
+- **Where:** https://betterworks.slack.com/archives/C0B54QF5GR2/p1796129792786649
+- **Summary:** Danish asked Jason Sites and Donnie to review 5 stacked talent-api PRs (#791–#795) for AI job skill generation (epic ENG-89523). They pick up to 10 Lightcast skills per job with no certifications, and cover a single-job regenerate endpoint, a bulk background run and AI generation after a CSV import.
+
+### 2026-12-01 — slack
+- **Who:** Jason Sites
+- **Where:** https://betterworks.slack.com/archives/C0B54QF5GR2/p1796094138610049?thread_ts=1795773545.662209&cid=C0B54QF5GR2
+- **Summary:** Jason pushed back on the career-path API design. The POSTs have no request bodies, naming is inconsistent, and it isn't clear how target_job_id is modelled or who is allowed to create a path. He suggested scoping it under /talent/development-plans/:id/career-paths and auto-creating development plans.
+
+### 2026-12-01 — gmail
+- **Who:** Nellie LeMonier (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1880216871748043552
+- **Summary:** Nellie set ENG-88995 (Mixpanel events for PDP/Adaptive Learning) to "Include in Release Notes: Yes", marked as not feature-flagged.
