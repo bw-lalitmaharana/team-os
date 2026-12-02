@@ -1001,3 +1001,58 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Eden Owen (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882206151225053918
 - **Summary:** Eden carried ENG-91443 (Recognition MCP, `recognition_list_hashtags`) over into Sprint 300.
+
+### 2026-12-02 — gmail
+- **Who:** Nellie LeMonier (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883393229864900012
+- **Summary:** On ENG-88105, proposed an internal (non-public) MCP that BetterAI calls for GenAI features to avoid bloating the public MCP server; asked Lalit to move the epic and associated Aha to Spring.
+
+### 2026-12-02 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0BEMU079J7/p1796154292139199?thread_ts=1796154292.139199&cid=C0BEMU079J7
+- **Summary:** Asked Ryan and JB to help Paul merge Meetings tools (critical for MCP + BetterAI in Winter); Ryan replied this must land before Paul's MCP PRs are tested/merged.
+
+### 2026-12-02 — slack
+- **Who:** Victor Chen
+- **Where:** https://betterworks.slack.com/archives/CHL819EM7/p1796134545434429
+- **Summary:** public-api-mcp PR #228 fixes the release CI (also posted in #pod-app-platform).
+
+### 2026-12-02 — slack
+- **Who:** Ryan Mulready
+- **Where:** https://betterworks.slack.com/archives/C0BEMU079J7/p1796163882756089?thread_ts=1796155032.466209&cid=C0BEMU079J7
+- **Summary:** New Relic logging PRs (public-api-mcp #229, agent-runtime #266, haven #7479); flagged agent-runtime can't be deployed after recent DevOps changes.
+
+### 2026-12-02 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0AD587F3RA/p1796149371703349?thread_ts=1796059350.664999&cid=C0AD587F3RA
+- **Summary:** Pluto MCP server fine but ChatGPT's saved tool list dropped goals tools; Asa asked to refresh (again after goals_update_goal → goals_manage_goal rename). Tools visible in MCP Inspector but still not callable in ChatGPT.
+
+### 2026-12-02 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/CELP1R10D/p1796180788847329
+- **Summary:** Filed ENG-91991 — conversations_list_questions omits participants so BetterAI asks managers who their report is; proposed always returning owner + peer.
+
+### 2026-12-02 — slack
+- **Who:** Mary Makris
+- **Where:** https://betterworks.slack.com/archives/C033TEH2T/p1796145315852009?thread_ts=1796121774.159799&cid=C033TEH2T
+- **Summary:** MCP remains beta; GA planned for the Winter release.
+
+### 2026-12-02 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796142705821709?thread_ts=1795453550.701729&cid=C01GYVBME90
+- **Summary:** MCP production rollout intentionally lagging; ships once most teams are ready, with a coordinated pre-prod release.
+
+### 2026-12-02 — slack
+- **Who:** Crystal Trifeletti / Sam East / Raj Sinkar
+- **Where:** https://betterworks.slack.com/archives/C0C2EJUFAG7/p1796136898877489
+- **Summary:** Deal pricing thread: Corey drafting MCP proposal for Nasdaq; Raj says MCP is in the foundations package with advanced AI packages paid; Cassie building package slides.
+
+### 2026-12-02 — slack
+- **Who:** Aha bot
+- **Where:** https://betterworks.slack.com/archives/C0BKR5AM9R7/p1796166480165939
+- **Summary:** MEET-55 "MCP Tools & Prompts for Meetings" moved Pre-Planning → In development, production date 2026-12-09.
+
+### 2026-12-02 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1796184010637619
+- **Summary:** Meetings items needing attention rose 21 → 24; ~14 of Paul Agustin's Meetings MCP items sit in Code Review ~15 working days (ENG-89256 15 days In Progress).

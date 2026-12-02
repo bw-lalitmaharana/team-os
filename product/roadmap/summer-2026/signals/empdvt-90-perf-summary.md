@@ -338,3 +338,23 @@ Bhavesh clarified the over-word-limit ticket doesn't need retries — instead pr
 - **Who:** Orphan Record Check bot
 - **Where:** https://betterworks.slack.com/archives/C0B8QJE1BM2/p1796096745508789
 - **Summary:** The same 2 Performance Summary orphans are still in Rainforest dsml (request `fe5ec83d-…` points to missing `summary_id` `cdac2843-…`). This is the twelfth day in a row, and nobody has picked it up.
+
+### 2026-12-02 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1796184317281979
+- **Summary:** ENG-73594 (Redesign the Performance Summary, Eden Owen) deployed to production in Haven v1.3771.0 → v1.3862.0.
+
+### 2026-12-02 — slack
+- **Who:** Orphan Record Check bot
+- **Where:** https://betterworks.slack.com/archives/C0B8QJE1BM2/p1796183006312489
+- **Summary:** Morning check still showed 2 Performance Summary orphans (same request fe5ec83d / summary cdac2843) — day 13.
+
+### 2026-12-02 — slack
+- **Who:** Orphan Record Check bot
+- **Where:** https://betterworks.slack.com/archives/C0B8QJE1BM2/p1796209183428169
+- **Summary:** Afternoon check reports 0 orphans — 13-day Performance Summary orphan issue resolved.
+
+### 2026-12-02 — slack
+- **Who:** Zendesk bot
+- **Where:** https://betterworks.slack.com/archives/C03QDA82H/p1796135291440419?thread_ts=1792072694.027919&cid=C03QDA82H
+- **Summary:** Ticket #43471 (AMC Theatres super admin visibility to performance summary) marked solved.

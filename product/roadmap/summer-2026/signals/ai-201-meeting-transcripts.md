@@ -1889,3 +1889,8 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Eden Owen (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1880791610923687514
 - **Summary:** Eden carried ENG-89633 (reconcile meetings with the available transcripts for edge cases) into Sprint 300. This is its third sprint, after 298 and 299.
+
+### 2026-12-02 — slack
+- **Who:** Lalit Maharana
+- **Where:** https://betterworks.slack.com/archives/D0B58DS1W1K/p1796195233429119
+- **Summary:** Asked Harshini Vijay to review ENG-91998 — MS Teams transcripts: connect modal + meetings UI when Teams replaces Zoom.

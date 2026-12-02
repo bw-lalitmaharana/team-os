@@ -666,3 +666,28 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** Nellie LeMonier (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1880216871748043552
 - **Summary:** Nellie set ENG-88995 (Mixpanel events for PDP/Adaptive Learning) to "Include in Release Notes: Yes", marked as not feature-flagged.
+
+### 2026-12-02 — slack
+- **Who:** Harikrishnan S
+- **Where:** https://betterworks.slack.com/archives/C0B54QF5GR2/p1796136095426079?thread_ts=1796136095.426079&cid=C0B54QF5GR2
+- **Summary:** Shared curated "Career Path Demo Data - MVP v2" (285 job–skill mappings, 40 demo jobs across 5 families, curated by Nitish) that drives skill match % in the demo.
+
+### 2026-12-02 — slack
+- **Who:** Jason Sites
+- **Where:** https://betterworks.slack.com/archives/C0B54QF5GR2/p1796143448147619?thread_ts=1795773545.662209&cid=C0B54QF5GR2
+- **Summary:** Winter PRs should change auto-create flows to 1 user = 1 Talent Profile = 1 IDP; only employees create career paths in Winter, but design must support creating one for another user.
+
+### 2026-12-02 — slack
+- **Who:** Nataliia Savenko
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1796195694291719?thread_ts=1796195694.291719&cid=C0BF3S95Y04
+- **Summary:** Asked Rinku and Sriram to confirm 12/23/26 as the Aha production date for career-path tickets.
+
+### 2026-12-02 — slack
+- **Who:** Pankaj Lohmor
+- **Where:** https://betterworks.slack.com/archives/C0B54QF5GR2/p1796201892942699
+- **Summary:** All career-path demo talent-api work moves to a career-path-demo branch to avoid Talent review bottlenecks; schema changes (incl. Danish's PR) still merge to main with Talent approval, rest merges after the December break.
+
+### 2026-12-02 — slack
+- **Who:** Pankaj Lohmor
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1796202378101919
+- **Summary:** Requested review of career path MVP authz policy changes (authorization-api PR #785).
