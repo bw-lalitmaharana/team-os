@@ -338,3 +338,18 @@ Bhavesh clarified the over-word-limit ticket doesn't need retries — instead pr
 - **Who:** Orphan Record Check bot
 - **Where:** https://betterworks.slack.com/archives/C0B8QJE1BM2/p1796096745508789
 - **Summary:** The same 2 Performance Summary orphans are still in Rainforest dsml (request `fe5ec83d-…` points to missing `summary_id` `cdac2843-…`). This is the twelfth day in a row, and nobody has picked it up.
+
+### 2026-12-04 — slack
+- **Who:** Orphan Record Check bot
+- **Where:** https://betterworks.slack.com/archives/C0B8QJE1BM2/p1796355379234789
+- **Summary:** Rainforest dsml now shows 0 Performance Summary orphans, along with 0 Feedback Summary and 0 Skill Discovery orphans. The 2 orphans that sat there for 12+ days since 11-20 are resolved.
+
+### 2026-12-04 — slack
+- **Who:** Jason Zhang
+- **Where:** https://betterworks.slack.com/archives/C04N1P7N1PT/p1796342559410129?thread_ts=1796342559.410129&cid=C04N1P7N1PT
+- **Summary:** Jason shared the recording of last night's demo and discussion of "MCP skills for Performance Summary".
+
+### 2026-12-04 — gmail
+- **Who:** Ankit Sharma (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883643427608350358
+- **Summary:** Ankit shared the write-up for the ENG-91166 spike (Performance Summary in BetterAI: one agent vs parallel sub-agents). It compares four options: a backend tool, an MCP prompt, a skill over MCP, and subagents. The MCP prompt and skill are built and tested in BetterAI with timings compared against the product, but the subagent prototype isn't done yet. Lalit, Nellie and Jason Zhang are cc'd.

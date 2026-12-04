@@ -1001,3 +1001,48 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Eden Owen (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882206151225053918
 - **Summary:** Eden carried ENG-91443 (Recognition MCP, `recognition_list_hashtags`) over into Sprint 300.
+
+### 2026-12-04 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796313598163349
+- **Summary:** JB opened PRs to flatten the Core MCP tool responses (ENG-91165): BetterWorks #28989 and public-api-mcp #239. MCP E2E test updates follow once they're deployed.
+
+### 2026-12-04 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796322598911189
+- **Summary:** JB opened quality-automation-services #259, which updates the MCP E2E tests for the flattened Core tools (ENG-91165).
+
+### 2026-12-04 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796329019415659
+- **Summary:** JB opened PRs to remove the behavior instructions from the goal LLM tool descriptions (ENG-89911): goals-api #1011 and public-api-mcp #240.
+
+### 2026-12-04 — slack
+- **Who:** Ryan Mulready
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796319776604359
+- **Summary:** Ryan opened public-api-mcp #236, which links Haven data and page records to prompts. Only the conversation draft is covered so far.
+
+### 2026-12-04 — slack
+- **Who:** Ryan Mulready
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796334457963869
+- **Summary:** Ryan opened public-api-mcp #237, which links Haven pages and tools to data resources.
+
+### 2026-12-04 — slack
+- **Who:** Aditya Maliyan
+- **Where:** https://betterworks.slack.com/archives/C08HR9851PS/p1796380741118409?thread_ts=1796380741.118409&cid=C08HR9851PS
+- **Summary:** Aditya asked for review of feedback-api #839, which fixes rich-text handling for manage responses in the Feedback MCP. The thread has 33 replies and is still under debate.
+
+### 2026-12-04 — slack
+- **Who:** Ryan Mulready
+- **Where:** https://betterworks.slack.com/archives/C08HR9851PS/p1796386801091819?thread_ts=1796380741.118409&cid=C08HR9851PS
+- **Summary:** Ryan pushed back on feedback-api #839. He says MCP should not change data before returning it: if content is saved as HTML it should come back as HTML, with no special handling for lists. He also proposed updating the rich-text guidance in the creating-llm-tools-endpoints skill. This sets a cross-pod MCP output convention.
+
+### 2026-12-04 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1796356829075459
+- **Summary:** Meetings items needing attention went from 21 back up to 23. Meetings MCP is still stalled: ENG-89256 has been In Progress for 17 working days, and about 13 Paul Agustin MCP items are in Code Review at 14–17 working days, with several public-api-mcp PRs still drafts.
+
+### 2026-12-04 — slack
+- **Who:** Justine OConnell
+- **Where:** https://betterworks.slack.com/archives/C09DP7MRB8X/p1796315354422039?thread_ts=1796315354.422039&cid=C09DP7MRB8X
+- **Summary:** Marketing is planning a customer webinar on MCP in January. The main promotional push is in January, with one email going out before Christmas. This is an external commitment that depends on MCP readiness.

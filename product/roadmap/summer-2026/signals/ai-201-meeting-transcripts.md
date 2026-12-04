@@ -1889,3 +1889,8 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Eden Owen (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1880791610923687514
 - **Summary:** Eden carried ENG-89633 (reconcile meetings with the available transcripts for edge cases) into Sprint 300. This is its third sprint, after 298 and 299.
+
+### 2026-12-04 — gmail
+- **Who:** Zoom (no-reply)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883627028683779164
+- **Summary:** Zoom notes are ready for "Project Plan | Meeting Transcript" (4 Dec, 12:00 IST). The email has no AI summary, only a link to My Notes, so run /meeting-debrief to capture what was decided.

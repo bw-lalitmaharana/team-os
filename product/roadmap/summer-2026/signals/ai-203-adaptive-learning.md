@@ -666,3 +666,8 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** Nellie LeMonier (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1880216871748043552
 - **Summary:** Nellie set ENG-88995 (Mixpanel events for PDP/Adaptive Learning) to "Include in Release Notes: Yes", marked as not feature-flagged.
+
+### 2026-12-04 — gmail
+- **Who:** Zoom AI summary (attendees: Nataliia Savenko, Pankaj Lohmor, Danish Sharma, Nitish Devadiga, Yogendra)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883564900397331958
+- **Summary:** At the PDP + Career Path stand-up, the team moved testing from the perf-test environment to Rainforest. The skill-gap branches are merged and Career Path CRUD PRs are open. Nataliia finished the non-AI career-path workflow. The Talent team takes over the job-list skills UI and will reuse Danish's generate work, and Danish's schema PR is waiting on Donnie's review.
