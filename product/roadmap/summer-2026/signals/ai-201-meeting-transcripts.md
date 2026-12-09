@@ -1894,3 +1894,23 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Zoom (no-reply)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883627028683779164
 - **Summary:** Zoom notes are ready for "Project Plan | Meeting Transcript" (4 Dec, 12:00 IST). The email has no AI summary, only a link to My Notes, so run /meeting-debrief to capture what was decided.
+
+### 2026-12-09 — slack
+- **Who:** Hemant Kumar
+- **Where:** https://betterworks.slack.com/archives/C04N1P7N1PT/p1796810833764909
+- **Summary:** Hemant asked for review of llm-engine PR #795. It deploys a meeting-transcript fix to Rainforest.
+
+### 2026-12-09 — slack
+- **Who:** Dori Tucker
+- **Where:** https://betterworks.slack.com/archives/C0CKK5ZG546/p1796745912244379
+- **Summary:** In #oppty-duckcreek, Dori listed what the Duck Creek deal asks for: 1:1 integrations with MS Teams and Zoom transcripts, MCP, Outlook calendar, BetterAI and Performance Summary. This is deal demand for transcripts.
+
+### 2026-12-09 — gmail
+- **Who:** Hemant Kumar (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882981233480618986
+- **Summary:** Hemant moved ENG-86326 (extract developmental signals from meeting transcripts) from In Progress to Code Review and set it to 5 points.
+
+### 2026-12-09 — gmail
+- **Who:** Zoom AI summary (Lalit / Nellie 1:1, 8 Dec)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884071690178166044
+- **Summary:** Signals are nearly done. They go to Rainforest this week and to Champagne and Pratt next week, and MS Teams is set for 12 Jan. Teams account access is still blocked because Rinku is out, so Lalit will chase the meetings-team admins and Nellie will check her Entra admin account.

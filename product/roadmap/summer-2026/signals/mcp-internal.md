@@ -1046,3 +1046,63 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Justine OConnell
 - **Where:** https://betterworks.slack.com/archives/C09DP7MRB8X/p1796315354422039?thread_ts=1796315354.422039&cid=C09DP7MRB8X
 - **Summary:** Marketing is planning a customer webinar on MCP in January. The main promotional push is in January, with one email going out before Christmas. This is an external commitment that depends on MCP readiness.
+
+### 2026-12-09 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0AN2EVSU3S/p1796770736027809?thread_ts=1796770736.027809&cid=C0AN2EVSU3S
+- **Summary:** Nellie and JB plan to release the latest MCP tools and prompts (core, then public MCP) to pre-prod on Wednesday 9 Dec in the afternoon. She asked the Goals, Conversations, Feedback and Recognition services to deploy to pre-prod first, because the tools won't work without them. Sudin said Feedback is already deployed and Conversations will be redeployed.
+
+### 2026-12-09 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C0BEMU079J7/p1796753919611569?thread_ts=1796750939.374069&cid=C0BEMU079J7
+- **Summary:** JB plans to cherry-pick the Core changes into release 299 for MCP pre-prod this week, then release to prod on 12/16. Cheau-Long asked for this so he can smoke-test analytics MCP in prod before his PTO, and he is out until 1/19.
+
+### 2026-12-09 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796763609291899?thread_ts=1796763609.291899&cid=C01GYVBME90
+- **Summary:** JB opened the PR that cherry-picks the Core MCP changes to pre-prod (BetterWorks #28995, covering ENG-91221 and ENG-91165), with process overrides ENG-92300 and ENG-92302.
+
+### 2026-12-09 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0BEMU079J7/p1796751273823589
+- **Summary:** In Champagne, the MCP scopes for Conversations, Feedback, Talent and Recognition turned off by themselves after an authorization and then came back. The cause is unknown.
+
+### 2026-12-09 — slack
+- **Who:** Dori Tucker
+- **Where:** https://betterworks.slack.com/archives/C0B0Q5WBN0N/p1796752356886229?thread_ts=1796752356.886229&cid=C0B0Q5WBN0N
+- **Summary:** Dori reported that MCP isn't working for Pluto or Champagne in either Claude or ChatGPT, even after reconnecting.
+
+### 2026-12-09 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C0AKJJJLPE3/p1796743107595569?thread_ts=1796743019.575449&cid=C0AKJJJLPE3
+- **Summary:** The MCP Analytics Tools tests in perf-test fail every time JB re-runs them, on input-schema validation and on catalog and query-metrics errors. He flagged it to Cheau-Long.
+
+### 2026-12-09 — slack
+- **Who:** Ryan Mulready
+- **Where:** https://betterworks.slack.com/archives/C0BEMU079J7/p1796763537170979
+- **Summary:** Ryan opened PRs that improve logging across Haven #7553, agent-runtime #282 and public-api-mcp #248. They record which tool and which argument caused an error, without logging user data.
+
+### 2026-12-09 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1796788852906209
+- **Summary:** Meetings MCP is still stalled. ENG-89256 has been In Progress for 20 working days, and 13 Paul Agustin MCP stories have sat in Code Review for 17–20 working days, with most public-api-mcp PRs still drafts.
+
+### 2026-12-09 — gmail
+- **Who:** Zoom AI summary (Cross team sync on AI Chat, 8 Dec)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884036121673243558
+- **Summary:** MCP goes to pre-prod first and to prod after next Tuesday's deploy, and meetings may not make GA. Customers will be steered to the BW-MCP route for GA. Cheau-Long's analytics engine is ready to test behind a secret flag for 5–20 beta customers, including Sony Interactive. Impersonation write tools are on hold until the auth gaps are documented.
+
+### 2026-12-09 — gmail
+- **Who:** Zoom AI summary (App Platform QA & Product Acceptance, 9 Dec)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884074972305569878
+- **Summary:** MCP goes to pre-prod this afternoon. Three MCP platform-board tickets still need Abhishek's QA: a schema-output change (including the edge case of fiscal-calendar names with semicolons), removing "beta" from the authorization screen, and a pen-test fix for origin headers.
+
+### 2026-12-09 — gmail
+- **Who:** Zoom AI summary (Lalit / Nellie 1:1, 8 Dec)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884071690178166044
+- **Summary:** After Nellie's roadmap review with Jay-Z, AI-module MCP tools move to the spring release and an internal (non-public) MCP will serve BetterAI. Existing GenAI features will move to their individual pods (Talent, Goals, Meetings), and Nellie and Lalit will partner on that transition in spring.
+
+### 2026-12-09 — gmail
+- **Who:** Automation for Jira
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1876553198002044755
+- **Summary:** ENG-88105 (AI Modules – MCP Tools & Prompts) grew from 17 to 19 points. It has kept growing since September, when it started at 3.

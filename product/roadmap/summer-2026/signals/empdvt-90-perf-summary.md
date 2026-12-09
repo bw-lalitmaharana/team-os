@@ -353,3 +353,23 @@ Bhavesh clarified the over-word-limit ticket doesn't need retries — instead pr
 - **Who:** Ankit Sharma (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883643427608350358
 - **Summary:** Ankit shared the write-up for the ENG-91166 spike (Performance Summary in BetterAI: one agent vs parallel sub-agents). It compares four options: a backend tool, an MCP prompt, a skill over MCP, and subagents. The MCP prompt and skill are built and tested in BetterAI with timings compared against the product, but the subagent prototype isn't done yet. Lalit, Nellie and Jason Zhang are cc'd.
+
+### 2026-12-09 — slack
+- **Who:** Hemant Kumar
+- **Where:** https://betterworks.slack.com/archives/C04N1P7N1PT/p1796782384806889
+- **Summary:** PRs for ENG-90745 are up for review (haven #7555, llm-engine #793). Summaries that took 5–8 minutes showed a generic error because the UI stopped polling at 5 minutes while the server allows 8. The polling limit is now 9 minutes.
+
+### 2026-12-09 — slack
+- **Who:** Dori Tucker
+- **Where:** https://betterworks.slack.com/archives/C0CKK5ZG546/p1796745912244379
+- **Summary:** The Duck Creek opportunity lists Performance Summary among the features it asks for, alongside MCP, transcripts and BetterAI.
+
+### 2026-12-09 — gmail
+- **Who:** Ankit Sharma (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883643427608350358
+- **Summary:** On ENG-91166, Ankit said the sub-agent prototyping will continue in a new spike, ENG-92317. Lalit and Nellie are cc'd.
+
+### 2026-12-09 — gmail
+- **Who:** Zoom AI summary (AI Platform Product Acceptance, 8 Dec)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884076570656477479
+- **Summary:** Nellie will do one final check on the Performance Summary ticket before she moves it. Tejas leaves Friday 11 Dec, and Harikrishnan takes over the quality process.
