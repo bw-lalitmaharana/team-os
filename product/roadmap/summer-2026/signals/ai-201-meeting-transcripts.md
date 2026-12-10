@@ -1914,3 +1914,13 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Zoom AI summary (Lalit / Nellie 1:1, 8 Dec)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884071690178166044
 - **Summary:** Signals are nearly done. They go to Rainforest this week and to Champagne and Pratt next week, and MS Teams is set for 12 Jan. Teams account access is still blocked because Rinku is out, so Lalit will chase the meetings-team admins and Nellie will check her Entra admin account.
+
+### 2026-12-10 — slack
+- **Who:** Harshini Vijay, Hiten Khuman
+- **Where:** https://betterworks.slack.com/archives/C0BM2R0SM2B/p1796895905850799
+- **Summary:** Harshini drafted the confirmation text for switching the preferred conferencing provider: MS Teams replaces Zoom for all 1:1s, and users who haven't consented will be prompted the next time they open 1:1s so they start getting Teams transcripts. Hiten said the same prompt applies when switching from Teams back to Zoom.
+
+### 2026-12-10 — gmail
+- **Who:** Hiten Khuman (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884176194392828289
+- **Summary:** ENG-92067 (MS Teams integration card and auth flow) was rescoped after a design and tech review. Connected-by info, the setup-guide link and the preferred-provider info come off the card. The two setup steps (Transcript API, Access Policy) and their PowerShell commands stay visible. Setup errors become one generic warning. Per-step error indicators are deprioritized, and the Meetings team owns the frontend.

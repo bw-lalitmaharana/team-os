@@ -373,3 +373,8 @@ Bhavesh clarified the over-word-limit ticket doesn't need retries — instead pr
 - **Who:** Zoom AI summary (AI Platform Product Acceptance, 8 Dec)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884076570656477479
 - **Summary:** Nellie will do one final check on the Performance Summary ticket before she moves it. Tejas leaves Friday 11 Dec, and Harikrishnan takes over the quality process.
+
+### 2026-12-10 — slack
+- **Who:** Nellie LeMonier (via Jira bot)
+- **Where:** https://betterworks.slack.com/archives/CAXJ20Y6M/p1796874144868819
+- **Summary:** Nellie closed support incident ENG-90746 (AMC Theatres: date error when regenerating the AI Performance Summary), moving it from Waiting For Response to Done.

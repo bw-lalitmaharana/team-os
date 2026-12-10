@@ -1106,3 +1106,33 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Automation for Jira
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1876553198002044755
 - **Summary:** ENG-88105 (AI Modules – MCP Tools & Prompts) grew from 17 to 19 points. It has kept growing since September, when it started at 3.
+
+### 2026-12-10 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0298HV20/p1796857837721259
+- **Summary:** Nellie announced in #general that MCP v0.167.0 is live on Champagne, with GA to production targeted for next week. It adds write tools (goals, goal comments, recognition, conversation and feedback drafts), analytics read tools for admins, the draft_conversation_responses prompt and a new /services/bw-mcp/mcp route (the old mcp-beta route still works). Feedback goes to #champagne-mcp-support, and BetterAI is the preferred test client.
+
+### 2026-12-10 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0BEMU079J7/p1796867050723289?thread_ts=1796867050.723289&cid=C0BEMU079J7
+- **Summary:** In a Rainforest test of the Draft Conversation Responses prompt, Claude completed every evidence lookup first try, while BetterAI missed sources such as peer feedback and took 171 s. Nellie filed four fixes: ENG-92386 (agent runtime, Jason Zhang), ENG-92392 (prompt), ENG-92393 (goals tool argument examples as JSON, maybe JB) and ENG-92394 (analytics metric guidance, Cheau-Long).
+
+### 2026-12-10 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1796845650573599?thread_ts=1796845650.573599&cid=C43EBBLCV
+- **Summary:** JB requested approval to deploy Core v1.299.1 and MCP (public-api-mcp #249) to pre-production only, under overrides ENG-92300 and ENG-92302 and ops ticket OPS-3903. Nellie later confirmed in #pod-ai-chat that the latest MCP is in pre-prod.
+
+### 2026-12-10 — slack
+- **Who:** Jason Zhang
+- **Where:** https://betterworks.slack.com/archives/C0BEMU079J7/p1796855588458419
+- **Summary:** Jay-Z deployed the latest agent-runtime to Pluto, Champagne and Orchard using the new bw-mcp path, with impersonation and page context turned on.
+
+### 2026-12-10 — slack
+- **Who:** Taylor Choi / Nellie LeMonier (early-access bot)
+- **Where:** https://betterworks.slack.com/archives/C0AS5U6HWBU/p1796858101209499
+- **Summary:** Nellie approved early access ENG-92372 for Outfront to join the MCP Beta, because they want to test MCP with Copilot.
+
+### 2026-12-10 — gmail
+- **Who:** Zoom AI summary (App Platform Daily Standup, 9 Dec)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884116936535535547
+- **Summary:** JB thinks the ChatGPT MCP integration may be failing because the tool list exceeds a 5,000-token limit, which could force a tool restructure. He is confirming this with Ryan. A list-delimiter (semicolon/pipe) spike is deferred until after the winter release so it doesn't affect GA.

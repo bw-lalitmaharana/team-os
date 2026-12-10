@@ -676,3 +676,8 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** Zoom AI summary (attendees: Pankaj Lohmor, Yogendra, Sujith Kharvi, Danish Sharma, Harikrishnan S, Sriram CS, Nataliia Savenko)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884018093683121468
 - **Summary:** At the 8 Dec PDP + Career Path stand-up, Sriram said the demo env is on track for the end of the week. Code freeze is Thursday morning IST, and the risks are the LLM-engine deploy to the perf-test env and no access yet to the dev Kubernetes cluster. Nitish's LLM-engine PR must merge by 9 Dec.
+
+### 2026-12-10 — gmail
+- **Who:** Zoom AI summary (PDP + Career Path Stand Up, 9 Dec; attendees: Rinku, Nataliia Savenko, Harikrishnan S, Pankaj Lohmor, Sriram CS, Nitish Devadiga, Sujith Kharvi)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884108031879805492
+- **Summary:** The demo is moving from Dev1Perf to Pluto because Dev1Perf is unstable. Nitish must fix the LLM-engine deploy by 10 Dec (Tejas deployed an older build and leaves Friday). Pankaj will coordinate the LLM-engine and Talent deploys by Friday, target LNT pre-deploy Wednesday, and have everything on Pluto by early to mid next week. Sriram says the demo is on track.
