@@ -1136,3 +1136,28 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Zoom AI summary (App Platform Daily Standup, 9 Dec)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884116936535535547
 - **Summary:** JB thinks the ChatGPT MCP integration may be failing because the tool list exceeds a 5,000-token limit, which could force a tool restructure. He is confirming this with Ryan. A list-delimiter (semicolon/pipe) spike is deferred until after the winter release so it doesn't affect GA.
+
+### 2026-12-11 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0B0Q5WBN0N/p1796935549307969?thread_ts=1796926501.607749&cid=C0B0Q5WBN0N
+- **Summary:** Nellie found the root cause of goal creates failing on Champagne. MCP v0.167.0, which has goals_manage_goal (ENG-90230), went to Champagne/Pluto/Orchard, but goals-api there is still v1.582.0 and lacks /llm-tools/goals/manage. The result is 26 calls from 4 users, all 404. Rainforest (goals-api v1.595) works, with 411 creates. Promoting MCP must ship goals-api v1.595 or later with it. She also cross-posted to #eng-mcp.
+
+### 2026-12-11 — slack
+- **Who:** Nellie LeMonier, Victor Chen
+- **Where:** https://betterworks.slack.com/archives/CTEDNQQLS/p1796935983742409?thread_ts=1796935983.742409&cid=CTEDNQQLS
+- **Summary:** Nellie asked for a goals-api deploy to Champagne, Pluto and Orchard. After JB deployed, Victor confirmed that goals_manage_goal and goals_manage_comment now work.
+
+### 2026-12-11 — slack
+- **Who:** Jason Bilyeu, Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/CTEDNQQLS/p1796950631891289?thread_ts=1796935983.742409&cid=CTEDNQQLS
+- **Summary:** goals-api v1.596.0 goes to prod for P1 ENG-92196. Until the public MCP prod release next Wednesday, goals_create_goal, update_goal and create_comment will 404 on prod MCP (v0.81.0). Nellie accepted this as a known issue: in the last 30 days only Ingenio used those tools, and not since 1 Dec. Reads are unaffected.
+
+### 2026-12-11 — slack
+- **Who:** Ryan Mulready
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1796932867052779
+- **Summary:** Ryan asked for review of public-api-mcp #252, which adds more logging for unauthorized MCP requests.
+
+### 2026-12-11 — slack
+- **Who:** Cristina Madrigal
+- **Where:** https://betterworks.slack.com/archives/C033TEH2T/p1796936972095969?thread_ts=1796936972.095969&cid=C033TEH2T
+- **Summary:** SIE wants a year-by-year ratings distribution by leader and region in one view, and asked whether it will be available through MCP. BetterBrain found no source confirming MCP access to Insights visuals, so this is customer demand for analytics tools in MCP.

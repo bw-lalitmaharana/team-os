@@ -1924,3 +1924,48 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Hiten Khuman (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884176194392828289
 - **Summary:** ENG-92067 (MS Teams integration card and auth flow) was rescoped after a design and tech review. Connected-by info, the setup-guide link and the preferred-provider info come off the card. The two setup steps (Transcript API, Access Policy) and their PowerShell commands stay visible. Setup errors become one generic warning. Per-step error indicators are deprioritized, and the Meetings team owns the frontend.
+
+### 2026-12-11 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C0ACYVAG5A8/p1796927863369719?thread_ts=1796927863.369719&cid=C0ACYVAG5A8
+- **Summary:** Nellie reviewed the MS Teams designs and ENG-91997 and asked four things. Hide the preferred-provider dropdown for single-provider orgs. Agree a plan for "connected but not preferred". Design the state where the preferred provider is disconnected (no auto-promote, per the 3 Dec scrum). Decide whether two Teams cards will confuse admins.
+
+### 2026-12-11 — slack
+- **Who:** Harshini Vijay
+- **Where:** https://betterworks.slack.com/archives/C0ACYVAG5A8/p1796933643307269?thread_ts=1796927863.369719&cid=C0ACYVAG5A8
+- **Summary:** Harshini replied to Nellie with the design rationale. The "connected but not preferred" design was archived after a technical discussion. Whether to keep two Teams cards or merge them is a Product decision. She asked Lalit to confirm any changes to the agreed scope and asked Engineering to explain the technical decisions.
+
+### 2026-12-11 — slack
+- **Who:** Harshini Vijay
+- **Where:** https://betterworks.slack.com/archives/C0ACYVAG5A8/p1796978576842759
+- **Summary:** After today's scrum, Harshini posted design updates. The Teams cards are renamed "Microsoft Teams – Betterworks Bot" and "Microsoft Teams – Meeting Transcripts". The preferred-provider setting is hidden unless two or more providers are enabled. The success toast links to the preferred-provider setting, and the incomplete-setup message for Teams is updated. Lalit, Hiten and Anirudh are asked to review.
+
+### 2026-12-11 — slack
+- **Who:** Tanveer Farooq
+- **Where:** https://betterworks.slack.com/archives/C0ACYVAG5A8/p1796986578067739
+- **Summary:** In the winter release status, Recognition is done, while Give Feedback and Development goals are on track. MS Teams is on track for 10 Jan, with backend in code review and frontend not started. **The Zoom app was rejected from the Zoom Marketplace, so customers can't use it until it is approved** (details in #temp-zoom-app-review-results).
+
+### 2026-12-11 — gmail
+- **Who:** Hiten Khuman (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884258316670498142
+- **Summary:** Hiten put ENG-92068 (preferred conferencing provider setting) on hold pending confirmation, then posted the post-scrum rules. The setting is hidden when no provider is active, or when one is active and already preferred. The first provider connected is auto-preferred, and a disconnected preferred provider is never auto-replaced. Teams can be selected once connected, even before setup is done. Switching to Teams shows a warning that the old provider's transcripts stop immediately.
+
+### 2026-12-11 — gmail
+- **Who:** Hiten Khuman (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884176194392828289
+- **Summary:** Hiten updated ENG-92067 after the scrum. The Zoom integration titles are split into bot and transcripts. The success toast links to the preferred-provider settings only when an additional provider is connected. Preferred-provider management stays off the Integrations page, and guidance moves into support docs.
+
+### 2026-12-11 — gmail
+- **Who:** Anirudh Atole (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883894198577279590
+- **Summary:** Anirudh moved ENG-92022 (MS Teams transcript short-polling worker, consumer and shared ingestion flow) from Ready for Development to In Progress.
+
+### 2026-12-11 — gmail
+- **Who:** Nellie LeMonier (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883519209653835656
+- **Summary:** On ENG-89246 (Meetings MCP Phase 0, insight scoping), Nellie asked Anuj and Hemant to decide whether to enforce caller scoping by policy or by guards, and whether a JWT user token is used. This follows up the open AC item for Lalit to confirm the intended callers of /meetings/actions/process.
+
+### 2026-12-11 — gmail
+- **Who:** Zoom (meeting assets)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884262933764314149
+- **Summary:** "Project Plan | Meeting Transcript" was held 11 Dec at 12:00. Only My Notes were produced and there is no AI summary in the email, so review in Zoom if needed.

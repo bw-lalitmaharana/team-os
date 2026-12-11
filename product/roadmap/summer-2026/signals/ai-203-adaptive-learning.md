@@ -681,3 +681,28 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** Zoom AI summary (PDP + Career Path Stand Up, 9 Dec; attendees: Rinku, Nataliia Savenko, Harikrishnan S, Pankaj Lohmor, Sriram CS, Nitish Devadiga, Sujith Kharvi)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884108031879805492
 - **Summary:** The demo is moving from Dev1Perf to Pluto because Dev1Perf is unstable. Nitish must fix the LLM-engine deploy by 10 Dec (Tejas deployed an older build and leaves Friday). Pankaj will coordinate the LLM-engine and Talent deploys by Friday, target LNT pre-deploy Wednesday, and have everything on Pluto by early to mid next week. Sriram says the demo is on track.
+
+### 2026-12-11 — slack
+- **Who:** Harikrishnan S
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1796915798091419
+- **Summary:** Harikrishnan shared a guide plus scripts and SQL for seeding Career Path demo data on dev1-perftest. The same steps work for any test environment.
+
+### 2026-12-11 — slack
+- **Who:** Pankaj Lohmor
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1796920713650189
+- **Summary:** Pankaj asked for review of the career path UI bug-fix PR (haven #7573, ENG-92443). After it merged, an E2E failure alert fired in #nextgen-haven-tests.
+
+### 2026-12-11 — slack
+- **Who:** Sriram CS
+- **Where:** https://betterworks.slack.com/archives/C0AKLDMRADV/p1796969524594839
+- **Summary:** Sriram said Career Path pressure on Yogendra should ease after this week and moved him to help with Paul's PR reviews in #pod-mobile.
+
+### 2026-12-11 — slack
+- **Who:** Nitish Devadiga
+- **Where:** https://betterworks.slack.com/archives/C04N1P7N1PT/p1796981113113129?thread_ts=1796981113.113129&cid=C04N1P7N1PT
+- **Summary:** Nitish needs AI-platform approval on llm-engine #801, which adds the perftest group back to deploy/groups.yaml. Without it, the career path branch can't be released to dev1-perftest for QA.
+
+### 2026-12-11 — gmail
+- **Who:** Zoom AI summary (PDP + Career Path Stand Up, 10 Dec; attendees: Rinku, Danish, Nitish, Sujith, Nataliia, Yogendra, Pankaj, Harikrishnan, Sriram)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884199104178829898
+- **Summary:** The demo was postponed until Nitish's LLM-engine deploy lands, because only non-AI parts work today. The target is a recorded Dev1Perf demo by Friday or Monday and everything on Pluto/Orchard by the end of next week. Skill-enrichment UI work happens only if time allows (its backend is ready). Harikrishnan hit goal-service issues when creating development goals for skills marked "develop".
