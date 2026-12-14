@@ -378,3 +378,8 @@ Bhavesh clarified the over-word-limit ticket doesn't need retries — instead pr
 - **Who:** Nellie LeMonier (via Jira bot)
 - **Where:** https://betterworks.slack.com/archives/CAXJ20Y6M/p1796874144868819
 - **Summary:** Nellie closed support incident ENG-90746 (AMC Theatres: date error when regenerating the AI Performance Summary), moving it from Waiting For Response to Done.
+
+### 2026-12-14 — slack
+- **Who:** Sriram CS
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1797239636203479?thread_ts=1796998855.848929&cid=C0BF3S95Y04
+- **Summary:** The AI performance summary showed an error at the start of the career-path demo. Sriram asked Harikrishnan to fix it if it's a data error, or else cut that part or add a note when sharing the demo.

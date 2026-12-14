@@ -1969,3 +1969,48 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Zoom (meeting assets)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884262933764314149
 - **Summary:** "Project Plan | Meeting Transcript" was held 11 Dec at 12:00. Only My Notes were produced and there is no AI summary in the email, so review in Zoom if needed.
+
+### 2026-12-14 — slack
+- **Who:** Tanveer Farooq
+- **Where:** https://betterworks.slack.com/archives/C0ACYVAG5A8/p1797226034546279?thread_ts=1796986578.067739&cid=C0ACYVAG5A8
+- **Summary:** Tanveer told Sriram that the Zoom Beta route limits both how many customers can install and for how long. The team will ask Zoom whether its security concern is real or a false alarm, and fixing it would be a heavy lift (discussion is in #temp-zoom-app-review-results).
+
+### 2026-12-14 — slack
+- **Who:** Danish Sharma
+- **Where:** https://betterworks.slack.com/archives/C0CPWJVDXU3/p1797239097393189?thread_ts=1797004909.879029&cid=C0CPWJVDXU3
+- **Summary:** Danish told Nellie there is no production workaround. Transcripts work internally only because Zoom allows its own account's users by default. Customers need either the Beta program or the Marketplace, and the Marketplace route is blocked by an Angular dependency upgrade.
+
+### 2026-12-14 — slack
+- **Who:** Danish Sharma
+- **Where:** https://betterworks.slack.com/archives/C0ACYVAG5A8/p1797248722606539?thread_ts=1796986578.067739&cid=C0ACYVAG5A8
+- **Summary:** **Zoom approved Beta sharing for the US and EU Zoom apps, so outside customers can now install them.** Each app allows 10 installs, and reinstalls count, so the link shouldn't be used for testing. The link is valid until 11 Jan 2027 and can be extended twice to about 8 Mar 2027. Customers already connected keep working after it expires. The Marketplace publishing issues will be worked on in the meantime.
+
+### 2026-12-14 — gmail
+- **Who:** Danish Sharma / Rudulf Pescadera (Zoom Marketplace Security)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884541932633840714
+- **Summary:** Danish sent Zoom an expedite request for Beta "Share outside your account" approval, with Lalit, Tanveer and Anuj cc'd. Zoom replied that the apps are approved for Beta.
+
+### 2026-12-14 — gmail
+- **Who:** Hiten Khuman (via Figma, Meetings AI (MS Teams) file)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884529197914891948
+- **Summary:** Hiten tagged Lalit, Harshini and Anirudh. The backend doesn't get the AppId until MS Teams authentication completes, so the two post-auth setup steps can't be shown before the user authenticates.
+
+### 2026-12-14 — gmail
+- **Who:** Hiten Khuman (via Figma)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884531199882096621
+- **Summary:** Hiten confirmed the MS Teams flow: the user authenticates first, then sees and completes the two setup steps.
+
+### 2026-12-14 — gmail
+- **Who:** Harshini Vijay (via Figma)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884532807023832348
+- **Summary:** Harshini asked whether the MS Teams card moves to the Enabled section once authentication is done but before the two setup steps are complete. **Lalit is asked to share his view.**
+
+### 2026-12-14 — gmail
+- **Who:** Hiten Khuman (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884176194392828289
+- **Summary:** Hiten set the Feature Flag(s) field on ENG-92067 (MS Teams integration card and authentication flow).
+
+### 2026-12-14 — gmail
+- **Who:** Zoom (meeting assets)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884533073612531299
+- **Summary:** "Project Plan | Meeting Transcript" was held 14 Dec at 11:59. Only My Notes were produced and there is no AI summary in the email, so review in Zoom if needed.
