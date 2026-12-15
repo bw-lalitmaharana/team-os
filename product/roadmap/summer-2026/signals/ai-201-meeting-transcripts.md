@@ -1969,3 +1969,23 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Zoom (meeting assets)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884262933764314149
 - **Summary:** "Project Plan | Meeting Transcript" was held 11 Dec at 12:00. Only My Notes were produced and there is no AI summary in the email, so review in Zoom if needed.
+
+### 2026-12-15 — gmail
+- **Who:** Zoom (meeting assets)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884625012912437623
+- **Summary:** "Project Plan | Meeting Transcript" was held 15 Dec at 12:00. Only My Notes were produced and there is no AI summary in the email, so review in Zoom if needed.
+
+### 2026-12-15 — gmail
+- **Who:** Zoom (meeting assets)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884626367533492023
+- **Summary:** "Sagar / Lalit" was held 15 Dec at 12:31 (the slot for settling the recap/prep key data fields). Only My Notes were produced, with no AI summary, so the outcome needs a manual debrief.
+
+### 2026-12-15 — gmail
+- **Who:** Nellie LeMonier (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882981233480618986
+- **Summary:** On ENG-86326 (extract developmental signals from meeting transcripts), Nellie set "Include in Release Notes?" to No because the feature is behind a feature flag.
+
+### 2026-12-15 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882813575216937660
+- **Summary:** The Teams transcript stories ENG-91600 (authn-proxy provider) and ENG-91601 (meetings-api calls the Teams provider), plus ENG-89633 (reconcile meetings with transcripts), rolled over again into Sprint 301. ENG-91600 has sat in Code Review since early December.

@@ -706,3 +706,28 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** Zoom AI summary (PDP + Career Path Stand Up, 10 Dec; attendees: Rinku, Danish, Nitish, Sujith, Nataliia, Yogendra, Pankaj, Harikrishnan, Sriram)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884199104178829898
 - **Summary:** The demo was postponed until Nitish's LLM-engine deploy lands, because only non-AI parts work today. The target is a recorded Dev1Perf demo by Friday or Monday and everything on Pluto/Orchard by the end of next week. Skill-enrichment UI work happens only if time allows (its backend is ready). Harikrishnan hit goal-service issues when creating development goals for skills marked "develop".
+
+### 2026-12-15 — slack
+- **Who:** Harikrishnan S
+- **Where:** https://betterworks.slack.com/archives/C0B54QF5GR2/p1797260061076009?thread_ts=1797260061.076009&cid=C0B54QF5GR2
+- **Summary:** Harikrishnan shared Career Path AI demo recordings for the winter MVP (suggested roles, suggestions that update with the aspiration note, bridge roles, development summary) across tech, finance and retail personas on dev1-perftest. He asked Nataliya, Kate and Cheryl for feedback; the Pluto date is not yet confirmed.
+
+### 2026-12-15 — slack
+- **Who:** Pankaj Lohmor
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1797331244104499?thread_ts=1797331244.104499&cid=C0BF3S95Y04
+- **Summary:** Pankaj asked for review of talent-api #865, which merges latest main into the career-path demo branch and adds the pre-prod deploy tag. He also announced the career-path-demo branch deploy to the internal environment (#pod-talent-management).
+
+### 2026-12-15 — slack
+- **Who:** Sriram CS
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1797326731080219?thread_ts=1797318235.830129&cid=C0BF3S95Y04
+- **Summary:** Sriram asked the team to post an update in the career-path feature channel once the build is deployed to Pluto and tested.
+
+### 2026-12-15 — slack
+- **Who:** JIRA Nudge Bot (#eng-releasemgmt)
+- **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1797283207903209
+- **Summary:** The Haven production release (v1.3962.0) includes Career Path stories behind flags: AI suggested roles (ENG-90420), Generate Path (ENG-91935), bridge-role add/remove, pin path, and the admin AI toggles for job skills and role recommendations (ENG-91217).
+
+### 2026-12-15 — gmail
+- **Who:** Zoom AI summary (PDP + Career Path Stand Up, 14 Dec)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884560869043846624
+- **Summary:** The LLM-engine PRs are merged to main and the Talent API deploy is next. Harikrishnan signs off on 15 Dec and is out from 16 Dec, so the Pluto deploy must finish this week; Danish, Yogendra and Nitish release if Pankaj is away.

@@ -1161,3 +1161,38 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Cristina Madrigal
 - **Where:** https://betterworks.slack.com/archives/C033TEH2T/p1796936972095969?thread_ts=1796936972.095969&cid=C033TEH2T
 - **Summary:** SIE wants a year-by-year ratings distribution by leader and region in one view, and asked whether it will be available through MCP. BetterBrain found no source confirming MCP access to Insights visuals, so this is customer demand for analytics tools in MCP.
+
+### 2026-12-15 — slack
+- **Who:** Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/CELP1R10D/p1797341328096879
+- **Summary:** Nellie asked the Conversations team for the status of their pending MCP work. MCP is going to pre-prod again today and to production tomorrow (16 Dec), and she needs to know whether that work can be included.
+
+### 2026-12-15 — slack
+- **Who:** Maher Hanafi
+- **Where:** https://betterworks.slack.com/archives/C04KBSK65/p1797267211267899
+- **Summary:** All Claude Beta MCPs were decommissioned. Users must reconnect to the BetterWorks Pluto MCP server (sales) or BetterWorks Champagne (#champagne-mcp-support); the restricted MCP set is now live (#general).
+
+### 2026-12-15 — slack
+- **Who:** Cristina Madrigal / Nellie LeMonier
+- **Where:** https://betterworks.slack.com/archives/C033TEH2T/p1797287818254299?thread_ts=1797287818.254299&cid=C033TEH2T
+- **Summary:** SIE asked how to tell whether MCP is connected to their test or production instance. Nellie said users in both orgs must disconnect, switch to the production org, reconnect and run "who am I". BetterBrain noted no field labels the environment, so they should compare `org_uuid`.
+
+### 2026-12-15 — slack
+- **Who:** Jason Bilyeu
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1797282247444189
+- **Summary:** JB opened public-api-mcp #258 (plus E2E tests) for ENG-92586, a fix for legacy-protocol sessions across instances. He believes this has caused sporadic failed tool calls and early forced reconnects in production.
+
+### 2026-12-15 — slack
+- **Who:** Hung Truong / Cheau-Long Ng
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1797290510544219
+- **Summary:** Hung opened goals-api #1019 and public-api-mcp #260 for ENG-92393, so goals-tool argument examples are JSON rather than query strings. Cheau-Long opened public-api-mcp #259 to improve analytics-tool accuracy with Gemma.
+
+### 2026-12-15 — slack
+- **Who:** Sudin Maharjan
+- **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1797283390693969
+- **Summary:** Conversation service v0.650.0 shipped to pre-prod and prod, including ENG-91991, which fixes the conversations_list_questions MCP tool so it returns participant information.
+
+### 2026-12-15 — slack
+- **Who:** JIRA Nudge Bot (#meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1797307229970439
+- **Summary:** Meetings MCP has 23 items needing attention. ENG-89256 (Phase 1 tiers and per-environment DISABLED_TOOLS) is in progress, and the 1:1-prep and week-prep prompts (ENG-89253/89254) are still open PRs after 24 working days.
