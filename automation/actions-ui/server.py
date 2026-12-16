@@ -4,7 +4,7 @@
 Run:  python3 automation/actions-ui/server.py   ->  http://127.0.0.1:8765
 The markdown file stays the source of truth: the UI rewrites only the table rows you edit.
 """
-import datetime, json, os, re, sys, tempfile, threading
+import datetime, json, os, re, shlex, subprocess, sys, tempfile, threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -245,6 +245,57 @@ def decide(pid, action):
         return result, extra
 
 
+def git_status():
+    """Ledger edits not on INBOX_REF yet (origin/main: what new Claude sessions and the routines read).
+
+    Read-only: runs status / rev-list / rev-parse and never fetches, commits or pushes. "On main" means as of
+    the last fetch (Inbox -> Sync fetches; a push updates it too). Returns {available: False, reason} when the
+    ledger is outside the repo or git is unavailable. `command` / `pull_command` are for the user to run.
+    """
+    root = os.path.realpath(inbox.ROOT)
+    rels = []
+    for p in (MD, DECISIONS):
+        r = os.path.relpath(os.path.realpath(p), root)
+        if r == os.pardir or r.startswith(os.pardir + os.sep):
+            return {"available": False, "reason": f"{os.path.basename(p)} is outside {root}"}
+        rels.append(r.replace(os.sep, "/"))
+
+    def git(*args):  # no optional index locks, so a commit you run in the terminal never collides with this
+        return inbox._git("--no-optional-locks", "-c", "core.quotepath=off", *args, timeout=15)
+
+    def count(rng):
+        r = git("rev-list", "--count", rng, "--", *rels)
+        out = r.stdout.strip()
+        return int(out) if r.returncode == 0 and out.isdigit() else None
+
+    ref = inbox.REF
+    try:
+        st = git("status", "--porcelain", "--untracked-files=all", "--", *rels)
+        if st.returncode:
+            return {"available": False, "reason": (st.stderr.strip() or "git status failed")[:200]}
+        branch = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+        ahead, behind = count(f"{ref}..HEAD"), count(f"HEAD..{ref}")
+    except (OSError, subprocess.SubprocessError) as e:
+        return {"available": False, "reason": f"{type(e).__name__}: {e}"[:200]}
+
+    changed = [{"path": ln[3:], "state": ln[:2].strip()} for ln in st.stdout.splitlines() if ln.strip()]
+    remote, _, ref_branch = ref.partition("/")
+    on_ref = branch == ref_branch
+    q, cd = shlex.quote, f"cd {shlex.quote(inbox.ROOT)}"
+    pull = f"git pull --no-rebase --no-edit {q(remote)} {q(ref_branch)}"  # routines push to main hourly: always pull first
+    steps = []
+    if branch not in ("HEAD", ""):  # detached HEAD: suggest nothing rather than a commit on no branch
+        if changed:
+            steps += ["git add " + " ".join(q(c["path"]) for c in changed),
+                      "git commit -m " + q(f"open-actions: triage {datetime.date.today().isoformat()}")]
+        if changed or ahead:
+            steps += [pull, f"git push {q(remote)} {q(ref_branch)}"] if on_ref else [f"git push -u {q(remote)} {q(branch)}"]
+    return {"available": True, "branch": branch, "ref": ref, "on_ref": on_ref, "changed": changed,
+            "ahead": ahead, "behind": behind,
+            "command": " && ".join([cd, *steps]) if steps else "",
+            "pull_command": f"{cd} && {pull}" if on_ref else ""}
+
+
 class H(BaseHTTPRequestHandler):
     def _send(self, code, body, ctype="application/json"):
         data = body if isinstance(body, bytes) else body.encode()
@@ -265,6 +316,8 @@ class H(BaseHTTPRequestHandler):
             return self._send(200, json.dumps(parse(read_lines())))
         if self.path == "/api/inbox":
             return self._send(200, json.dumps(inbox_view()))
+        if self.path == "/api/git":
+            return self._send(200, json.dumps(git_status()))
         if self.path == "/api/meta":
             return self._send(200, json.dumps({"tracks": TRACKS, "people": {p["name"]: p.get("role", "") for p in PEOPLE}}))
         if self.path in ("/", "/index.html"):
