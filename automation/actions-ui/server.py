@@ -4,14 +4,20 @@
 Run:  python3 automation/actions-ui/server.py   ->  http://127.0.0.1:8765
 The markdown file stays the source of truth: the UI rewrites only the table rows you edit.
 """
-import datetime, json, os, re, sys, tempfile
+import datetime, json, os, re, sys, tempfile, threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import inbox
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 MD = os.environ.get("ACTIONS_MD", os.path.join(ROOT, "product/meeting-transcripts/open-actions.md"))
 HTML = os.path.join(os.path.dirname(__file__), "index.html")
 PORT = int(os.environ.get("PORT", 8765))
 HERE = os.path.dirname(__file__)
+DECISIONS = os.environ.get("INBOX_DECISIONS", os.path.join(os.path.dirname(MD), "inbox-decisions.json"))
+LOCK = threading.Lock()  # one read-modify-write of the ledger or the decisions at a time
+INBOX_SECTION = "Lalit's open items — Inbox accepted (Zoom poll)"
 
 
 def load_json(name):
@@ -127,6 +133,118 @@ def save(lines):
     os.replace(tmp, MD)
 
 
+# ---- Inbox: proposals from the hourly Zoom poll ----
+class Refuse(Exception):
+    def __init__(self, code, msg):
+        super().__init__(msg)
+        self.code, self.msg = code, msg
+
+
+def numbered_rows(tables):
+    return [(t, r) for t in tables if t["header"] and t["header"][0] == "#" for r in t["rows"]]
+
+
+def inbox_view():
+    props = inbox.parse_proposals(inbox.read_source("proposals.md"))
+    done = inbox.parse_processed(inbox.read_source("processed.md"))
+    dec = inbox.load_decisions(DECISIONS)
+    num = {r["cells"][0]: r for _, r in numbered_rows(parse(read_lines()))}
+    open_rows = [r for r in num.values() if not re.search(r"✅|⛔", r["cells"][-1])]
+    for p in props:
+        p["decision"] = dec.get(p["id"])
+        p["row"] = None
+        if p["kind"] in ("done", "not-needed", "update"):
+            r = num.get(re.sub(r"\D", "", p["target"]) if re.search(r"\d", p["target"]) else "")
+            if r:
+                p["row"] = {"num": r["cells"][0], "text": r["title"], "status": r["cells"][-1]}
+        if p["kind"] == "new":
+            best = max(((inbox.similar(p["proposal"], r["title"]), r) for r in open_rows), default=(0, None), key=lambda x: x[0])
+            if best[0] >= 0.5:
+                p["similar"] = {"num": best[1]["cells"][0], "text": best[1]["title"], "score": round(best[0], 2)}
+    return {"proposals": props, "info": inbox.source_info(),
+            "processed": {"total": len(done), "recent": sorted(done, key=lambda d: d["date"], reverse=True)[:8]},
+            "has_data": inbox.read_source("proposals.md") is not None or bool(done)}
+
+
+def _short(s, n=80):
+    return s if len(s) <= n else s[: n - 1].rstrip() + "…"
+
+
+def accept_new(p, lines):
+    tables = parse(lines)
+    nums = [int(r["cells"][0]) for _, r in numbered_rows(tables) if r["cells"][0].isdigit()]
+    n = max(nums, default=0) + 1
+    track = next((t["name"] for t in TRACKS if t["name"].lower() == p["track"].strip().lower()), "")
+    action = (f"**{track}:** " if track else "") + p["proposal"].strip()
+    cells = [str(n), action, "Zoom poll: " + p["source"].strip(), p["deadline"].strip() or "—", "🟡 Open (unverified)"]
+    t = next((t for t in tables if t["section"] == INBOX_SECTION and t["header"][:1] == ["#"]), None)
+    if t:
+        lines.insert((t["rows"][-1]["line"] if t["rows"] else t["header_line"] + 1) + 1, fmt(cells))
+    else:
+        at = next((i for i, ln in enumerate(lines) if re.match(r"##\s+(Cross-pod|Archived)", ln)), None)
+        block = [f"## {INBOX_SECTION}", "",
+                 "> Accepted from the hourly Zoom poll Inbox. Rows are **unverified** until you confirm them against the meeting.", "",
+                 "| # | Action | From | Deadline | Status |", "|---|--------|------|----------|--------|", fmt(cells), ""]
+        if at is None:
+            lines.extend([""] + block if lines and lines[-1].strip() else block)
+        else:
+            lines[at:at] = block
+    return f"Added as #{n}", {"row": str(n)}
+
+
+def accept_status(p, lines):
+    m = re.search(r"\d+", p["target"])
+    hit = next(((t, r) for t, r in numbered_rows(parse(lines)) if m and r["cells"][0] == m.group()), None)
+    if not hit:
+        raise Refuse(422, f"Row {p['target'] or '?'} is not in open-actions.md (it may be on another branch). Dismiss it, or add it first.")
+    _, r = hit
+    if re.search(r"✅|⛔", r["cells"][-1]):
+        return f"#{r['cells'][0]} was already closed — recorded the decision, row unchanged", {"row": r["cells"][0]}
+    icon, word = ("✅", "Done") if p["kind"] == "done" else ("⛔", "Not needed")
+    cells = list(r["cells"])
+    cells[-1] = f"{icon} {word} {datetime.date.today().isoformat()} (Zoom poll: {_short(p['source'])})"
+    lines[r["line"]] = fmt(cells)
+    return f"#{r['cells'][0]} marked {word}", {"row": r["cells"][0]}
+
+
+def decide(pid, action):
+    with LOCK:
+        props = {p["id"]: p for p in inbox.parse_proposals(inbox.read_source("proposals.md"))}
+        dec = inbox.load_decisions(DECISIONS)
+        if action == "restore":  # only dismissals / reviews are reversible; a ledger edit is undone in the UI itself
+            if dec.get(pid, {}).get("decision") not in ("dismissed", "reviewed"):
+                raise Refuse(409, "Only dismissed or reviewed items can be restored.")
+            del dec[pid]
+            inbox.save_decisions(DECISIONS, dec)
+            return "Restored to pending", {}
+        p = props.get(pid)
+        if not p:
+            raise Refuse(404, "That proposal is no longer in the Inbox — sync and retry.")
+        if pid in dec:
+            raise Refuse(409, f"Already {dec[pid].get('decision')}.")
+        result, extra = "Dismissed", {}
+        if action == "dismiss":
+            rec = {"decision": "dismissed"}
+        elif action == "reviewed":
+            rec = {"decision": "reviewed"}
+            result = "Marked reviewed"
+        elif action == "accept":
+            if p["kind"] in ("new", "done", "not-needed"):
+                lines = read_lines()
+                result, extra = (accept_new if p["kind"] == "new" else accept_status)(p, lines)
+                save(lines)
+                rec = {"decision": "accepted", **extra}
+            else:
+                rec = {"decision": "reviewed"}
+                result = "Marked reviewed"
+        else:
+            raise Refuse(400, "Unknown action.")
+        rec["at"] = datetime.datetime.now().isoformat(timespec="seconds")
+        dec[pid] = rec
+        inbox.save_decisions(DECISIONS, dec)
+        return result, extra
+
+
 class H(BaseHTTPRequestHandler):
     def _send(self, code, body, ctype="application/json"):
         data = body if isinstance(body, bytes) else body.encode()
@@ -145,6 +263,8 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/api/tables":
             return self._send(200, json.dumps(parse(read_lines())))
+        if self.path == "/api/inbox":
+            return self._send(200, json.dumps(inbox_view()))
         if self.path == "/api/meta":
             return self._send(200, json.dumps({"tracks": TRACKS, "people": {p["name"]: p.get("role", "") for p in PEOPLE}}))
         if self.path in ("/", "/index.html"):
@@ -154,29 +274,40 @@ class H(BaseHTTPRequestHandler):
 
     def do_PUT(self):  # edit a row; refuses if the file changed underneath
         b = self._json()
-        lines = read_lines()
-        n = b["line"]
-        if n >= len(lines) or lines[n] != b["raw"]:
-            return self._send(409, json.dumps({"error": "File changed on disk; reload."}))
-        lines[n] = fmt(b["cells"])
-        save(lines)
+        with LOCK:
+            lines = read_lines()
+            n = b["line"]
+            if n >= len(lines) or lines[n] != b["raw"]:
+                return self._send(409, json.dumps({"error": "File changed on disk; reload."}))
+            lines[n] = fmt(b["cells"])
+            save(lines)
         self._send(200, json.dumps({"ok": True}))
 
-    def do_POST(self):  # append a row to a table
-        b = self._json()
-        lines = read_lines()
-        tables = parse(lines)
-        t = next((t for t in tables if t["header_line"] == b["header_line"]), None)
-        if not t or lines[t["header_line"]].strip() != b["header_raw"].strip():
-            return self._send(409, json.dumps({"error": "File changed on disk; reload."}))
-        at = (t["rows"][-1]["line"] if t["rows"] else t["header_line"] + 1) + 1
-        lines.insert(at, fmt(b["cells"]))
-        save(lines)
+    def do_POST(self):
+        if self.path == "/api/inbox/sync":
+            return self._send(200, json.dumps(inbox.sync()))
+        if self.path == "/api/inbox/decide":
+            b = self._json()
+            try:
+                msg, extra = decide(str(b.get("id", "")), str(b.get("action", "")))
+            except Refuse as e:
+                return self._send(e.code, json.dumps({"error": e.msg}))
+            return self._send(200, json.dumps({"ok": True, "message": msg, **extra}))
+        b = self._json()  # append a row to a table
+        with LOCK:
+            lines = read_lines()
+            tables = parse(lines)
+            t = next((t for t in tables if t["header_line"] == b["header_line"]), None)
+            if not t or lines[t["header_line"]].strip() != b["header_raw"].strip():
+                return self._send(409, json.dumps({"error": "File changed on disk; reload."}))
+            at = (t["rows"][-1]["line"] if t["rows"] else t["header_line"] + 1) + 1
+            lines.insert(at, fmt(b["cells"]))
+            save(lines)
         self._send(200, json.dumps({"ok": True}))
 
 
 if __name__ == "__main__":
     if not os.path.exists(MD):
         sys.exit(f"Not found: {MD}")
-    print(f"Editing {MD}\nhttp://127.0.0.1:{PORT}  (Ctrl+C to stop)")
+    print(f"Editing {MD}\nInbox: {inbox.INBOX_DIR or inbox.REF}  decisions: {DECISIONS}\nhttp://127.0.0.1:{PORT}  (Ctrl+C to stop)")
     ThreadingHTTPServer(("127.0.0.1", PORT), H).serve_forever()

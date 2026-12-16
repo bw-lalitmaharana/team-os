@@ -94,10 +94,27 @@ dialog::backdrop{background:rgba(10,12,18,.5)}
 .df{padding:12px 18px;border-top:1px solid var(--bd);display:flex;gap:8px;justify-content:flex-end}
 #toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:8px 16px;border-radius:99px;font-size:13px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}
 #toast.show{opacity:1}#toast.err{background:var(--red);color:#fff}
+.tabs{display:inline-flex;border:1px solid var(--bd);border-radius:8px;background:var(--card);overflow:hidden}
+.tabs button{border:0;border-left:1px solid var(--bd);background:transparent;padding:4px 14px;cursor:pointer;font-size:13px;font-weight:600;color:var(--mut)}
+.tabs button:first-child{border-left:0}
+.tabs button.on{background:var(--acc);color:#fff}
+.bdg{display:none;background:var(--red);color:#fff;border-radius:99px;font-size:11px;line-height:16px;padding:0 6px;margin-left:5px}.bdg.show{display:inline-block}
+body[data-view=inbox] .search,body[data-view=inbox] #new,body[data-view=inbox] #ctl{display:none}
+.ibs{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--mut);margin-bottom:16px;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px}
+.ibs .sp{flex:1}.ibs .warn{color:var(--amb)}.ibs .bad{color:var(--red)}
+.ibh h2{text-transform:none;letter-spacing:0;font-size:14px}.ibh{cursor:default}
+.card.dec{opacity:.62}
+.quote{margin:8px 0 0;padding:5px 10px;border-left:3px solid var(--bd);color:var(--mut);font-size:13px;background:var(--grybg);border-radius:0 6px 6px 0}
+.tgt{margin-top:6px;font-size:13px;color:var(--mut);border:1px dashed var(--bd);border-radius:8px;padding:5px 9px}
+.dup{margin-top:6px;font-size:12.5px;color:var(--amb);background:var(--ambbg);border-radius:6px;padding:3px 9px}
+.verdict{font-size:12.5px;color:var(--mut);text-align:right}
+details.rd{margin-top:22px;color:var(--mut);font-size:13px}details.rd summary{cursor:pointer;margin-bottom:6px}
+details.rd div{display:flex;gap:10px;padding:2px 0}details.rd b{color:var(--fg);font-weight:500}
 @media(max-width:640px){header{position:static}.card{grid-template-columns:1fr}.num{display:none}.acts{flex-wrap:wrap}.search{flex-basis:100%}.sum{margin-left:0}}
 </style></head><body>
 <header>
- <div class="bar"><h1>Team OS Actions</h1><span class="sp"></span>
+ <div class="bar"><h1>Team OS Actions</h1>
+  <nav class="tabs"><button data-v="actions">Actions</button><button data-v="inbox">Inbox<span class="bdg" id="ibc"></span></button></nav><span class="sp"></span>
   <div class="search"><input id="q" placeholder="Search actions, people, sources…" autocomplete="off"><kbd>/</kbd></div>
   <button class="btn pri" id="new" title="Add an action (n)">+ New</button>
   <button class="ic" id="reload" title="Reload from file">↻</button></div>
@@ -110,8 +127,8 @@ dialog::backdrop{background:rgba(10,12,18,.5)}
 <div id="toast"></div>
 <script>
 const $=s=>document.querySelector(s);
-const DEF={group:'track',status:'open',type:'',track:'',who:'',raised:'',sort:'urgency'},NONE='__none';
-let T=[],META={tracks:[],people:{}},R=[],S={...DEF},collapsed={};
+const DEF={group:'track',status:'open',type:'',track:'',who:'',raised:'',sort:'urgency',view:'actions',ibf:'pending'},NONE='__none';
+let T=[],META={tracks:[],people:{}},R=[],S={...DEF},collapsed={},IB=null,ibSyncing=false;
 try{const o=localStorage.getItem('af2');
  if(o)S={...DEF,...JSON.parse(o)};else{const old=localStorage.getItem('af');if(old)S.status=old}
  collapsed=JSON.parse(localStorage.getItem('ac2')||'{}')}catch(e){}
@@ -135,7 +152,7 @@ const av=n=>`<span class="av" style="background:hsl(${hue(n)} 50% 42%)">${esc(in
 const person=n=>`<button class="pp" data-who="${esc(n)}" title="${esc(n+(META.people[n]?' — '+META.people[n]:''))} · click to filter">${av(n)}${esc(n)}</button>`;
 function toast(t,err){const e=$('#toast');e.textContent=t;e.className='show'+(err?' err':'');clearTimeout(toast.t);toast.t=setTimeout(()=>e.className='',err?4000:1800)}
 
-async function load(){try{T=await (await fetch('/api/tables')).json();build();render()}catch(e){toast('Cannot reach server',1)}}
+async function load(){try{T=await (await fetch('/api/tables')).json();build();await loadInbox();render()}catch(e){toast('Cannot reach server',1)}}
 async function api(method,body,ok){const r=await fetch('/api/row',{method,body:JSON.stringify(body)});
  if(!r.ok){toast((await r.json()).error||'Error — reload and retry',1);return false}toast(ok||'Saved');await load();return true}
 
@@ -233,6 +250,7 @@ function card(x,q){
  return el}
 
 function render(){
+ if(S.view==='inbox')return renderInbox();
  const q=$('#q').value.trim().toLowerCase(),app=$('#app');
  const vis=R.filter(x=>pass(x,null,q)),gs=groups(vis);
  chips(q,vis.length);ctl(q,gs);app.innerHTML='';
@@ -248,6 +266,69 @@ function render(){
   s.querySelector('.sh').onclick=e=>{if(e.target.closest('.add'))return;collapsed[ck]=!collapsed[ck];saveC();render()};
   if(canAdd)s.querySelector('.add').onclick=()=>S.group==='track'?openForm(null,null,{track:gr.track}):openForm(gr.t,null);
   const list=s.querySelector('.list');gr.rows.forEach(x=>list.appendChild(card(x,q)));app.appendChild(s)})}
+
+// ---- Inbox: proposals from the hourly Zoom poll. Nothing changes in the ledger until you press Accept. ----
+const KINDS={new:['New action','blu'],done:['Looks done','grn'],'not-needed':['Not needed?',''],update:['Update','amb']};
+const IBF=[['pending','Pending'],['accepted','Accepted'],['dismissed','Dismissed'],['all','All']];
+const nextNum=()=>1+Math.max(0,...T.filter(hasNum).flatMap(t=>t.rows.map(r=>parseInt(r.cells[0]))).filter(n=>!isNaN(n)));
+const since=iso=>{if(!iso)return'never';const m=Math.round((Date.now()-new Date(iso))/6e4);
+ return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
+const ibState=p=>!p.decision?'pending':p.decision.decision==='dismiss'||p.decision.decision==='dismissed'?'dismissed':'accepted';
+function badge(){const n=IB?IB.proposals.filter(p=>!p.decision).length:0,b=$('#ibc');b.textContent=n;b.className='bdg'+(n?' show':'')}
+async function loadInbox(){try{const r=await fetch('/api/inbox');IB=r.ok?await r.json():null}catch(e){IB=null}badge()}
+async function syncInbox(quiet){if(ibSyncing)return;ibSyncing=true;if(S.view==='inbox')renderInbox();
+ try{const r=await (await fetch('/api/inbox/sync',{method:'POST',body:'{}'})).json();
+  if(!r.ok)toast(r.error||'Sync failed',1);else if(!quiet)toast('Synced');}catch(e){toast('Cannot reach server',1)}
+ ibSyncing=false;await loadInbox();if(S.view==='inbox')renderInbox()}
+function setView(v){S.view=v;persist();document.body.dataset.view=v;
+ document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+ if(v==='inbox'){renderInbox();const i=IB&&IB.info;if(i&&i.source==='git'&&(!i.synced_at||Date.now()-new Date(i.synced_at)>3e5))syncInbox(true)}
+ else{$('#chips').innerHTML='';$('#ctl').innerHTML='';render()}}
+async function decide(p,action,btn){if(btn)btn.disabled=true;
+ try{const r=await fetch('/api/inbox/decide',{method:'POST',body:JSON.stringify({id:p.id,action})}),j=await r.json();
+  if(!r.ok){toast(j.error||'Error',1)}else toast(j.message||'Done');}catch(e){toast('Cannot reach server',1)}
+ await load()}
+
+function proposalCard(p){
+ const st=ibState(p),[kl,kc]=KINDS[p.kind]||KINDS.update,el=document.createElement('div');
+ el.className='card s-'+(kc==='grn'?'grn':kc==='blu'?'blu':kc==='amb'?'amb':'') +(st==='pending'?'':' dec');
+ const tags=[p.source&&`<span class="tag"><i>Source</i>${esc(p.source)}</span>`,p.deadline&&p.deadline!=='—'&&`<span class="tag"><i>Deadline</i>${esc(p.deadline)}</span>`,
+  p.track&&`<span class="tk" style="--c:${trackColor(p.track)}">${esc(p.track)}</span>`,p.proposed&&`<span class="tag"><i>Proposed</i>${esc(p.proposed)}</span>`].filter(Boolean).join('');
+ const tgt=p.kind==='new'?'':p.row?`<div class="tgt"><b>#${esc(p.row.num)}</b> ${md(p.row.text)} · <span class="badge ${cls[kind(p.row.status)]}">${md(p.row.status)}</span></div>`
+  :`<div class="tgt">Target <b>${esc(p.target||'?')}</b> is not in <code>open-actions.md</code> on this branch — you can still Dismiss it.</div>`;
+ const dup=p.similar?`<div class="dup">⚠ Possible duplicate of <b>#${esc(p.similar.num)}</b>: ${md(p.similar.text)} (${Math.round(p.similar.score*100)}% word overlap)</div>`:'';
+ const quote=p.evidence?`<blockquote class="quote">${md(p.evidence)}</blockquote>`:'';
+ let acts='';
+ if(st==='pending'){
+  const main=p.kind==='new'?`Add as #${nextNum()}`:p.kind==='done'?'✓ Mark done':p.kind==='not-needed'?'⛔ Mark not needed':'Mark reviewed';
+  acts=`<button class="btn ok" data-a="accept">${main}</button><button class="btn" data-a="dismiss">Dismiss</button>`}
+ else{const d=p.decision,w=d.decision==='dismiss'||d.decision==='dismissed'?'Dismissed':d.decision==='reviewed'?'Reviewed':'Accepted';
+  acts=`<div class="verdict">${w}${d.row?` → #${esc(d.row)}`:''}<br>${esc((d.at||'').slice(0,10))}</div>`+(w!=='Accepted'?'<button class="btn" data-a="restore">Restore</button>':'')}
+ el.innerHTML=`<div class="num" title="${esc(p.id)}">${p.kind==='new'?'＋':p.kind==='done'?'✓':p.kind==='not-needed'?'⛔':'↻'}</div>
+  <div><div class="t">${md(p.proposal)}</div>${quote}${tgt}${dup}
+   <div class="meta"><span class="badge ${kc}">${kl}</span>${tags}</div></div><div class="acts">${acts}</div>`;
+ el.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>decide(p,b.dataset.a,b));
+ return el}
+
+function renderInbox(){
+ const app=$('#app'),ch=$('#chips');$('#ctl').innerHTML='';
+ if(!IB){ch.innerHTML='';app.innerHTML='<div class="empty">Could not load the Inbox. Is the server up to date? Restart <code>server.py</code> and hard-refresh.</div>';return}
+ const ps=IB.proposals,cnt={pending:0,accepted:0,dismissed:0,all:ps.length};ps.forEach(p=>cnt[ibState(p)]++);
+ ch.innerHTML=IBF.map(([k,l])=>`<button class="chip ${S.ibf===k?'on':''}" data-f="${k}">${l} <b>${cnt[k]}</b></button>`).join('');
+ ch.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{S.ibf=b.dataset.f;persist();renderInbox()});
+ const i=IB.info,git=i.source==='git';
+ const stale=git&&i.synced_at&&Date.now()-new Date(i.synced_at)>36e5;
+ const strip=`<div class="ibs"><span>${git?`<b>${esc(i.where)}</b>${i.head?'@'+esc(i.head):''} · synced <span class="${stale?'warn':''}">${since(i.synced_at)}</span>`:`Reading <code>${esc(i.where)}</code>`}</span>
+  <span>${IB.processed.total} meeting${IB.processed.total===1?'':'s'} processed</span>${i.note?`<span class="warn">${esc(i.note)}</span>`:''}<span class="sp"></span>
+  ${git?`<button class="btn" id="sync" ${ibSyncing?'disabled':''}>${ibSyncing?'Syncing…':'↻ Sync from GitHub'}</button>`:''}</div>`;
+ const vis=ps.filter(p=>S.ibf==='all'||ibState(p)===S.ibf);
+ app.innerHTML=strip;
+ if(!IB.has_data)app.insertAdjacentHTML('beforeend',`<div class="empty">Nothing here yet.<br>The hourly Zoom poll writes proposals to <code>product/meeting-transcripts/inbox/</code> on <code>main</code>.${git?'<br>Press <b>Sync from GitHub</b> after its first run.':''}</div>`);
+ else if(!vis.length)app.insertAdjacentHTML('beforeend',`<div class="empty">${S.ibf==='pending'?'Inbox zero 🎉 — no proposals waiting.':'Nothing in this view.'}</div>`);
+ else{const sec=document.createElement('section');vis.forEach(p=>sec.appendChild(proposalCard(p)));app.appendChild(sec)}
+ if(IB.processed.recent.length)app.insertAdjacentHTML('beforeend',`<details class="rd"><summary>Recently processed meetings</summary>${IB.processed.recent.map(d=>`<div><span>${esc(d.date)}</span><b>${esc(d.topic)}</b><span>${esc(d.result)}</span></div>`).join('')}</details>`);
+ if($('#sync'))$('#sync').onclick=()=>syncInbox(false)}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>setView(b.dataset.v));
 
 $('#app').addEventListener('click',e=>{const b=e.target.closest('[data-who],[data-track]');if(!b)return;
  if(b.dataset.who)S.who=b.dataset.who;else S.track=b.dataset.track;persist();render();window.scrollTo({top:0})});
@@ -281,9 +362,11 @@ $('#dok').onclick=async()=>{const {t,r}=cur;
 
 document.addEventListener('click',e=>{if(!e.target.closest('.menu'))document.querySelectorAll('.menu.open').forEach(x=>x.classList.remove('open'))});
 document.addEventListener('keydown',e=>{const typing=/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||$('#dlg').open;
- if(e.key==='/'&&!typing){e.preventDefault();$('#q').focus()}
- if(e.key==='n'&&!typing&&!e.metaKey&&!e.ctrlKey){e.preventDefault();openForm(null,null)}
+ if(e.key==='/'&&!typing&&S.view!=='inbox'){e.preventDefault();$('#q').focus()}
+ if(e.key==='n'&&!typing&&!e.metaKey&&!e.ctrlKey&&S.view!=='inbox'){e.preventDefault();openForm(null,null)}
  if(e.key==='Escape'){$('#q').blur();document.querySelectorAll('.menu.open').forEach(x=>x.classList.remove('open'))}});
 $('#q').oninput=render;$('#new').onclick=()=>openForm(null,null);$('#reload').onclick=async()=>{await load();toast('Reloaded')};
-(async()=>{try{META=await (await fetch('/api/meta')).json()}catch(e){}load()})();
+(async()=>{try{META=await (await fetch('/api/meta')).json()}catch(e){}
+ try{T=await (await fetch('/api/tables')).json();build()}catch(e){toast('Cannot reach server',1)}
+ await loadInbox();setView(S.view==='inbox'?'inbox':'actions')})();
 </script></body></html>
