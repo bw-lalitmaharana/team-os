@@ -110,6 +110,13 @@ body[data-view=inbox] .search,body[data-view=inbox] #new,body[data-view=inbox] #
 .verdict{font-size:12.5px;color:var(--mut);text-align:right}
 details.rd{margin-top:22px;color:var(--mut);font-size:13px}details.rd summary{cursor:pointer;margin-bottom:6px}
 details.rd div{display:flex;gap:10px;padding:2px 0}details.rd b{color:var(--fg);font-weight:500}
+.gitb{max-width:1100px;margin:0 auto;padding:0 20px 8px;display:grid;gap:6px}.gitb[hidden]{display:none}
+.gl{display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;font-size:12.5px;line-height:1.45;background:var(--ambbg);color:var(--amb);border:1px solid color-mix(in srgb,var(--amb) 30%,transparent);border-radius:10px;padding:6px 8px 6px 12px}
+.gl.info{background:var(--blubg);color:var(--blu);border-color:color-mix(in srgb,var(--blu) 30%,transparent)}
+.gl>span:first-child{flex:1 1 320px;min-width:0}.gl b{font-weight:650}.gl .mut{color:var(--mut)}
+.gl code{font-size:12px;background:color-mix(in srgb,currentColor 10%,transparent);border-radius:4px;padding:0 4px}
+.gl .ic{padding:2px 10px;font-size:12px;color:var(--fg);white-space:nowrap}
+pre.cmd{margin:0;white-space:pre-wrap;word-break:break-all;font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:8px;padding:6px 10px;user-select:all}
 @media(max-width:640px){header{position:static}.card{grid-template-columns:1fr}.num{display:none}.acts{flex-wrap:wrap}.search{flex-basis:100%}.sum{margin-left:0}}
 </style></head><body>
 <header>
@@ -118,6 +125,7 @@ details.rd div{display:flex;gap:10px;padding:2px 0}details.rd b{color:var(--fg);
   <div class="search"><input id="q" placeholder="Search actions, people, sources…" autocomplete="off"><kbd>/</kbd></div>
   <button class="btn pri" id="new" title="Add an action (n)">+ New</button>
   <button class="ic" id="reload" title="Reload from file">↻</button></div>
+ <div class="gitb" id="gitb" hidden title="Compared with your last fetch of main (Inbox → Sync fetches; a push updates it too)"></div>
  <div class="chips" id="chips"></div>
  <div class="ctl" id="ctl"></div>
 </header>
@@ -128,7 +136,7 @@ details.rd div{display:flex;gap:10px;padding:2px 0}details.rd b{color:var(--fg);
 <script>
 const $=s=>document.querySelector(s);
 const DEF={group:'track',status:'open',type:'',track:'',who:'',raised:'',sort:'urgency',view:'actions',ibf:'pending'},NONE='__none';
-let T=[],META={tracks:[],people:{}},R=[],S={...DEF},collapsed={},IB=null,ibSyncing=false;
+let T=[],META={tracks:[],people:{}},R=[],S={...DEF},collapsed={},IB=null,ibSyncing=false,GIT=null,gitOpen=false;
 try{const o=localStorage.getItem('af2');
  if(o)S={...DEF,...JSON.parse(o)};else{const old=localStorage.getItem('af');if(old)S.status=old}
  collapsed=JSON.parse(localStorage.getItem('ac2')||'{}')}catch(e){}
@@ -152,7 +160,31 @@ const av=n=>`<span class="av" style="background:hsl(${hue(n)} 50% 42%)">${esc(in
 const person=n=>`<button class="pp" data-who="${esc(n)}" title="${esc(n+(META.people[n]?' — '+META.people[n]:''))} · click to filter">${av(n)}${esc(n)}</button>`;
 function toast(t,err){const e=$('#toast');e.textContent=t;e.className='show'+(err?' err':'');clearTimeout(toast.t);toast.t=setTimeout(()=>e.className='',err?4000:1800)}
 
-async function load(){try{T=await (await fetch('/api/tables')).json();build();await loadInbox();render()}catch(e){toast('Cannot reach server',1)}}
+async function load(){loadGit();try{T=await (await fetch('/api/tables')).json();build();await loadInbox();render()}catch(e){toast('Cannot reach server',1)}}
+// Unpushed-changes banner. Read-only: the server only runs git status / rev-list; you run the command it suggests.
+async function loadGit(){try{const r=await fetch('/api/git');GIT=r.ok?await r.json():null}catch(e){GIT=null}renderGit()}
+function renderGit(){const el=$('#gitb'),g=GIT;
+ if(!g||!g.available){el.hidden=true;el.innerHTML='';return}
+ const pl=(k,w)=>k+' '+w+(k===1?'':'s'),n=g.changed.length,a=g.ahead||0,ref=`<code>${esc(g.ref)}</code>`,parts=[];
+ if(n)parts.push(`<b>${pl(n,'file')} edited</b> <span class="mut">(${g.changed.map(c=>esc(c.path.split('/').pop())).join(', ')})</span>`);
+ if(a)parts.push(`<b>${pl(a,'commit')} not on main</b>`);
+ let h='';
+ if(parts.length){
+  const tail=!g.on_ref?(!g.branch||g.branch==='HEAD'?' Check out a branch first.':` You're on <b>${esc(g.branch)}</b>: merge it into main after pushing.`)
+   :g.behind?` Main also has ${pl(g.behind,'newer ledger commit')}; the command pulls them first.`:'';
+  h+=`<div class="gl"><span>⚠ Not on ${ref} yet: ${parts.join(' · ')}. New Claude sessions and the routines read ${ref}, so they can't see this until you push.${tail}</span>`
+   +(g.command?`<button class="ic" data-copy="command">Copy git command</button><button class="ic" data-show>${gitOpen?'Hide':'Show'}</button>`:'')+`</div>`}
+ else if(g.behind)h+=`<div class="gl info"><span>ℹ ${ref} has ${pl(g.behind,'newer ledger commit')} than this checkout. Pull, then ↻.</span>`
+   +(g.pull_command?`<button class="ic" data-copy="pull_command">Copy pull command</button>`:'')+`</div>`;
+ if(g.ahead===null)h+=`<div class="gl info"><span>ℹ Can't compare with ${ref} yet. Open Inbox → Sync to fetch it.</span></div>`;
+ const cmd=parts.length?g.command:g.pull_command;
+ if(gitOpen&&cmd)h+=`<pre class="cmd">${esc(cmd)}</pre>`;
+ el.innerHTML=h;el.hidden=!h}
+$('#gitb').onclick=async e=>{const b=e.target.closest('button');if(!b||!GIT)return;
+ if('show' in b.dataset){gitOpen=!gitOpen;renderGit();return}
+ const t=GIT[b.dataset.copy];if(!t)return;
+ try{await navigator.clipboard.writeText(t);toast('Copied. Paste it in your terminal')}catch(err){gitOpen=true;renderGit();toast('Copy blocked: select the command below',1)}};
+addEventListener('focus',loadGit);
 async function api(method,body,ok){const r=await fetch('/api/row',{method,body:JSON.stringify(body)});
  if(!r.ok){toast((await r.json()).error||'Error — reload and retry',1);return false}toast(ok||'Saved');await load();return true}
 
@@ -279,7 +311,7 @@ async function loadInbox(){try{const r=await fetch('/api/inbox');IB=r.ok?await r
 async function syncInbox(quiet){if(ibSyncing)return;ibSyncing=true;if(S.view==='inbox')renderInbox();
  try{const r=await (await fetch('/api/inbox/sync',{method:'POST',body:'{}'})).json();
   if(!r.ok)toast(r.error||'Sync failed',1);else if(!quiet)toast('Synced');}catch(e){toast('Cannot reach server',1)}
- ibSyncing=false;await loadInbox();if(S.view==='inbox')renderInbox()}
+ ibSyncing=false;loadGit();await loadInbox();if(S.view==='inbox')renderInbox()}
 function setView(v){S.view=v;persist();document.body.dataset.view=v;
  document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
  if(v==='inbox'){renderInbox();const i=IB&&IB.info;if(i&&i.source==='git'&&(!i.synced_at||Date.now()-new Date(i.synced_at)>3e5))syncInbox(true)}
@@ -366,7 +398,7 @@ document.addEventListener('keydown',e=>{const typing=/INPUT|TEXTAREA|SELECT/.tes
  if(e.key==='n'&&!typing&&!e.metaKey&&!e.ctrlKey&&S.view!=='inbox'){e.preventDefault();openForm(null,null)}
  if(e.key==='Escape'){$('#q').blur();document.querySelectorAll('.menu.open').forEach(x=>x.classList.remove('open'))}});
 $('#q').oninput=render;$('#new').onclick=()=>openForm(null,null);$('#reload').onclick=async()=>{await load();toast('Reloaded')};
-(async()=>{try{META=await (await fetch('/api/meta')).json()}catch(e){}
+(async()=>{loadGit();try{META=await (await fetch('/api/meta')).json()}catch(e){}
  try{T=await (await fetch('/api/tables')).json();build()}catch(e){toast('Cannot reach server',1)}
  await loadInbox();setView(S.view==='inbox'?'inbox':'actions')})();
 </script></body></html>

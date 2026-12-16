@@ -29,10 +29,18 @@ In the Inbox tab you **Accept** or **Dismiss** each one:
 Dismissed / reviewed items can be restored.
 
 - **Sync from GitHub** runs `git fetch origin main` and reads the inbox files via `git show origin/main:…` (cached in `automation/actions-ui/.cache/`, git-ignored). The UI also syncs automatically when you open the tab and the last sync is over 5 minutes old.
-- Decisions are stored in `product/meeting-transcripts/inbox-decisions.json`. It sits next to the ledger — **commit it together with `open-actions.md`** after a triage session. The UI itself never runs git except the read-only fetch.
+- Decisions are stored in `product/meeting-transcripts/inbox-decisions.json`. It sits next to the ledger — **commit it together with `open-actions.md`** after a triage session (the banner below gives you the command). The UI never commits or pushes; besides that fetch it only runs read-only `git status` / `rev-list`.
+
+## Not-on-main banner
+New Claude sessions and the cloud routines read the ledger from `origin/main`, so edits that sit only on your Mac are invisible to them. An amber banner under the header shows when `open-actions.md` or `inbox-decisions.json` has **uncommitted edits** or **commits not pushed** to `origin/main`, with a **Copy git command** button (`git add` those two files → `git commit` → `git pull --no-rebase` → `git push`; on another branch it pushes that branch and you merge it). You paste and run it yourself. A blue line shows when `main` has newer ledger commits than your checkout (pull, then ↻).
+
+- Compared with your **last fetch** of `origin/main`: Inbox → Sync fetches, and your own `git push` updates it.
+- Refreshes on load, after every save / Accept / Dismiss, after Sync, and when you switch back to the browser tab.
+- Hidden when everything is on `main`, or when `ACTIONS_MD` points outside the repo.
+- Counts commits by SHA, so commits on a branch (even pushed, or squash-merged) show as "not on main" until you switch to the updated `main`. On a detached HEAD it offers no command.
 - Env vars: `INBOX_DIR=<path>` read the inbox files from a plain folder instead of git (tests); `INBOX_REF` (default `origin/main`); `INBOX_DECISIONS=<path>`.
 
 ## Misc
 - Binds to 127.0.0.1 only. `ACTIONS_MD=<path>` and `PORT=<n>` override defaults.
-- Commit the files yourself after editing; the UI does not write to git.
+- Commit the files yourself after editing (the banner's command does it); the UI does not write to git.
 - Restart the server after pulling code changes (the HTML and the ledger are read per request, the Python is not).
