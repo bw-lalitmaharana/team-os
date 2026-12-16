@@ -15,7 +15,7 @@ python3 automation/actions-ui/server.py      # http://127.0.0.1:8765
 An hourly cloud routine (`inbox-poll-prompt.md`) reads newly finished Zoom meetings and **proposes** ledger changes. It never edits `open-actions.md` and never touches Jira/Aha. Proposals land in two append-only files on `main`:
 
 - `product/meeting-transcripts/inbox/proposals.md` — one row per proposal (`new` / `done` / `not-needed` / `update`), each with the quote it came from.
-- `product/meeting-transcripts/inbox/processed.md` — every meeting already looked at, so nothing is re-read.
+- `product/meeting-transcripts/inbox/processed.md` — every meeting already looked at, so nothing is re-read. Its Date column is the meeting's end time (UTC); the latest one is the **watermark** — each poll scans from the last synced meeting (minus an 8 h overlap), so it catches up after any downtime.
 
 In the Inbox tab you **Accept** or **Dismiss** each one:
 

@@ -2,7 +2,8 @@
 
 The routine (a cloud scheduled task, see inbox-poll-prompt.md) only ever APPENDS to two files on `main`:
   product/meeting-transcripts/inbox/proposals.md   one row per suggested change to open-actions.md
-  product/meeting-transcripts/inbox/processed.md   one row per Zoom meeting already read (so it is never re-read)
+  product/meeting-transcripts/inbox/processed.md   one row per Zoom meeting already read (so it is never re-read);
+                                                    its Date is the meeting END time (UTC) = the poll's watermark
 It never edits open-actions.md. Nothing reaches the ledger until you click Accept in the UI.
 
 Your decisions live in product/meeting-transcripts/inbox-decisions.json (next to the ledger, local to your branch),
