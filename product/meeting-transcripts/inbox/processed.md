@@ -1,0 +1,11 @@
+# Zoom poll - processed meetings
+
+> Append-only. One row per meeting already read, so it is never read twice.
+
+| UUID | Date | Topic | Result |
+|---|---|---|---|
+| 7326E56D-DF35-4EF5-9E1B-D3D6B287D5C3 | 2026-12-15 | PDP + Career Path Stand Up | no-actions |
+| 6D42B39C-D32B-40A3-B01C-664C657B7C8E | 2026-12-15 | Cross team sync on AI Chat (weekly) | no-actions |
+| 17902351-7BE3-4E28-B588-3F81EFAFF444 | 2026-12-15 | Meetings - MS Teams Sync | 2 proposals |
+| 4F10078D-6923-4080-908D-D180E2D29715 | 2026-12-16 | App Platform QA & Product Acceptance | no-actions |
+| C534C5C9-E620-4930-B781-E2F5078C133A | 2026-12-16 | AI Platform Product Acceptance | 2 proposals |
