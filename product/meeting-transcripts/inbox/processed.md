@@ -9,3 +9,4 @@
 | 17902351-7BE3-4E28-B588-3F81EFAFF444 | 2026-12-15 | Meetings - MS Teams Sync | 2 proposals |
 | 4F10078D-6923-4080-908D-D180E2D29715 | 2026-12-16 | App Platform QA & Product Acceptance | no-actions |
 | C534C5C9-E620-4930-B781-E2F5078C133A | 2026-12-16 | AI Platform Product Acceptance | 2 proposals |
+| 85606AD5-09E3-49BB-88D1-7D012E8EB290 | 2026-12-16T14:06Z | PDP + Career Path Stand Up | 1 proposal |
