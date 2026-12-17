@@ -14,3 +14,6 @@
 | 8ED2196C-C672-4043-954C-6883F0562743 | 2026-12-16T16:22Z | App Platform - Daily Standup (3X per week) | 1 proposal |
 | 31604BA8-50B3-4F5C-A3AF-57ED1BD9A4C5 | 2026-12-17T05:45Z | Harshini / Lalit | 4 proposals |
 | 6A1B6CB0-1A86-44A7-8C3C-1FCCF22AC3BE | 2026-12-17T04:33Z | Data Platform & AI Team - Daily Standup | 2 proposals |
+| DDCBC492-B0FC-4EE0-B3C0-331C5D3F1E4F | 2026-12-17T14:04Z | PDP + Career Path Stand Up | no-actions |
+| F433EF4B-A4A9-4CBE-B905-3250EAC8AAD4 | 2026-12-17T07:11Z | Project Plan / Meeting Transcript | 3 proposals |
+| 8D1F031F-9AB1-48CE-9CD3-BBE4815DDDA2 | 2026-12-17T06:17Z | Zoom Meeting | 1 proposal |
