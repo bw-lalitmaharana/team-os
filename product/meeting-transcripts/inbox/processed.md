@@ -17,3 +17,5 @@
 | DDCBC492-B0FC-4EE0-B3C0-331C5D3F1E4F | 2026-12-17T14:04Z | PDP + Career Path Stand Up | no-actions |
 | F433EF4B-A4A9-4CBE-B905-3250EAC8AAD4 | 2026-12-17T07:11Z | Project Plan / Meeting Transcript | 3 proposals |
 | 8D1F031F-9AB1-48CE-9CD3-BBE4815DDDA2 | 2026-12-17T06:17Z | Zoom Meeting | 1 proposal |
+| 2BDE6F08-D7D6-486D-AD29-9D13E68CE058 | 2026-12-17T17:01Z | App Platform Backlog Refinement | 2 proposals |
+| 6BDB3DB2-195C-461D-AADD-764DBB137FDA | 2026-12-17T17:47Z | Company All Hands | no-actions |
