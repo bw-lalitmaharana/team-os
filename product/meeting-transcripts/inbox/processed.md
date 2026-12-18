@@ -20,3 +20,4 @@
 | 2BDE6F08-D7D6-486D-AD29-9D13E68CE058 | 2026-12-17T17:01Z | App Platform Backlog Refinement | 2 proposals |
 | 6BDB3DB2-195C-461D-AADD-764DBB137FDA | 2026-12-17T17:47Z | Company All Hands | no-actions |
 | 95D417F1-227F-4983-ADCB-BA1D6CA67EF9 | 2026-12-18T04:52Z | Data Platform & AI Team - Daily Standup | 4 proposals |
+| 405AAE58-F648-4E5C-A3CE-6CE15A09AE4F | 2026-12-18T14:09Z | PDP + Career Path Stand Up | no-actions |
