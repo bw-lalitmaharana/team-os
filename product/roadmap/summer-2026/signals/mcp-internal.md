@@ -1196,3 +1196,18 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** JIRA Nudge Bot (#meetings-nudges)
 - **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1797307229970439
 - **Summary:** Meetings MCP has 23 items needing attention. ENG-89256 (Phase 1 tiers and per-environment DISABLED_TOOLS) is in progress, and the 1:1-prep and week-prep prompts (ENG-89253/89254) are still open PRs after 24 working days.
+
+### 2026-12-17 — slack
+- **Who:** Jason Bilyeu
+- **Where:** #pod-app-platform (Slack, 2026-12-17 21:14 IST)
+- **Summary:** JB opened BetterWorks PR #29015 to isolate MCP tokens from web tokens and allow multiple MCP tokens with unique scopes.
+
+### 2026-12-17 — slack
+- **Who:** Zendesk
+- **Where:** #customerfeedback (Slack, 2026-12-17 19:04 IST)
+- **Summary:** The support article draft for Betterworks MCP Server (NextGen) is waiting for review; Aha shows Connected Intelligence MCP GA as Shipped on 2026-12-17.
+
+### 2026-12-18 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** #meetings-nudges (Slack, 2026-12-18 09:30 IST)
+- **Summary:** Meetings board has 14 items needing attention; ENG-89256 (Meetings MCP Phase 1 tiers and DISABLED_TOOLS) is still in progress.

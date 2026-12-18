@@ -1989,3 +1989,28 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Eden Owen (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882813575216937660
 - **Summary:** The Teams transcript stories ENG-91600 (authn-proxy provider) and ENG-91601 (meetings-api calls the Teams provider), plus ENG-89633 (reconcile meetings with transcripts), rolled over again into Sprint 301. ENG-91600 has sat in Code Review since early December.
+
+### 2026-12-18 — slack
+- **Who:** Nellie LeMonier
+- **Where:** #meeting-transcript-integration (Slack, 2026-12-18 13:17 IST)
+- **Summary:** Nellie found that Zoom 1:1s ending before their scheduled end send the transcript immediately, so the meeting isn't yet "completed" and only the recap is generated; recommendations (action items, topics, goal updates) never run.
+
+### 2026-12-18 — slack
+- **Who:** Hiten Khuman
+- **Where:** #meeting-transcript-integration (Slack, 2026-12-18 13:31 IST)
+- **Summary:** Hiten's initial read of the early-end issue: the Zoom webhook ingests the transcript and triggers all three insights (Prep, Recap, Recommendations), and a meetings-api bug fix (PR #451) touched this path; investigation ongoing.
+
+### 2026-12-18 — slack
+- **Who:** Hiten Khuman
+- **Where:** #pod-integrations (Slack, 2026-12-18 18:23 IST)
+- **Summary:** Hiten raised haven PR #7689 adding MS Teams integration for Meetings Transcripts and asked for reviews.
+
+### 2026-12-17 — slack
+- **Who:** Nellie LeMonier
+- **Where:** DM with Nellie and Lalit (Slack, 2026-12-17 23:25 IST)
+- **Summary:** Nellie reviewed the Zoom Early Access page and flagged quick fixes (blank nominations deadline, name the Meetings Insights PM, no install-window dates).
+
+### 2026-12-18 — gmail
+- **Who:** Hiten Khuman (Jira), Harshini Vijay (Figma)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884176194392828289
+- **Summary:** ENG-92067 (haven MS Teams integration card and auth flow) moved to Code Review on 12-18, and ENG-91600 (Teams provider in authn-proxy) moved to Ready For QA. Harshini approved the step-4 provider-choice copy in the "Meetings AI (MS teams)" Figma, pending Lalit's OK.
