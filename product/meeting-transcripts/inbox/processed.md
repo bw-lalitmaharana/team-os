@@ -22,3 +22,5 @@
 | 95D417F1-227F-4983-ADCB-BA1D6CA67EF9 | 2026-12-18T04:52Z | Data Platform & AI Team - Daily Standup | 4 proposals |
 | 9020A5EF-82A2-4EA3-B760-03489A66B7E7 | 2026-12-18T06:41Z | Project Plan / Meeting Transcript | 3 proposals |
 | 405AAE58-F648-4E5C-A3CE-6CE15A09AE4F | 2026-12-18T14:09Z | PDP + Career Path Stand Up | no-actions |
+| DE2D4C90-45AA-47B4-A822-6E7DFB64BC7F | 2026-12-18T16:24Z | App Platform - Daily Standup (3X per week) | no-actions |
+| 647244D1-E22E-4756-98D4-B63BC61B065A | 2026-12-19T04:32Z | Ai usage dashboard | 3 proposals |
