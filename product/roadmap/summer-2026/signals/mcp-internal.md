@@ -1211,3 +1211,13 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** JIRA Nudge Bot
 - **Where:** #meetings-nudges (Slack, 2026-12-18 09:30 IST)
 - **Summary:** Meetings board has 14 items needing attention; ENG-89256 (Meetings MCP Phase 1 tiers and DISABLED_TOOLS) is still in progress.
+
+### 2026-12-21 — gmail
+- **Who:** Sweta Kande (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882186934336462049
+- **Summary:** ENG-89993 (NextGen Feedback MCP tools and prompts for Feedback) was marked Done on 12-21.
+
+### 2026-12-21 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** #meetings-nudges (Slack, 2026-12-21 09:30 IST)
+- **Summary:** Meetings board has 15 items needing attention; ENG-89256 (Meetings MCP Phase 1 tiers and DISABLED_TOOLS) is still in progress with Paul Agustin.

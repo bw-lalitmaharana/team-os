@@ -2014,3 +2014,13 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Hiten Khuman (Jira), Harshini Vijay (Figma)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884176194392828289
 - **Summary:** ENG-92067 (haven MS Teams integration card and auth flow) moved to Code Review on 12-18, and ENG-91600 (Teams provider in authn-proxy) moved to Ready For QA. Harshini approved the step-4 provider-choice copy in the "Meetings AI (MS teams)" Figma, pending Lalit's OK.
+
+### 2026-12-21 — gmail
+- **Who:** Hiten Khuman (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885165047578589228
+- **Summary:** ENG-92088 (haven MS Teams transcript states, wording and toast messages) was estimated at 1 point, got a scope-note comment on current limitations, and moved to Draft Ready for Refinement on 12-21.
+
+### 2026-12-21 — gmail
+- **Who:** Hiten Khuman (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883894198577279590
+- **Summary:** ENG-92022 (Meetings API MS Teams transcript short-polling worker and ingestion flow) was added to Sprint 301 on 12-21.
