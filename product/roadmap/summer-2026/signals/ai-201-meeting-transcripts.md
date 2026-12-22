@@ -2024,3 +2024,33 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Hiten Khuman (Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883894198577279590
 - **Summary:** ENG-92022 (Meetings API MS Teams transcript short-polling worker and ingestion flow) was added to Sprint 301 on 12-21.
+
+### 2026-12-22 — gmail
+- **Who:** Hiten Khuman (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885253853498648177
+- **Summary:** ENG-92088: Hiten asked Lalit to review MS Teams source labels, polling states and failure alerts (proceeding with them meanwhile); 12:18 UTC follow-up: per Anirudh Atole, a transcript may arrive up to 1 hour late despite 5-min polling, so product needs to pick wording for cases 1–3 (Option A recommended) and approve case 4 behavior.
+
+### 2026-12-22 — gmail
+- **Who:** Hemant Kumar (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885242427627911857
+- **Summary:** ENG-92663: delete + re-upload of a transcript replaces pending cards but keeps acted-on ones (dismissed dev goals don't return across the 1:1 series); confirmed with product in 21 Dec scrum as expected behavior.
+
+### 2026-12-22 — gmail
+- **Who:** Hiten Khuman (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884176194392828289
+- **Summary:** ENG-92067: cannot be QA'd until the authnproxy backend work has its RF deployment (release haven_v1.4040.0; Satish Tripathi assigned as tester).
+
+### 2026-12-22 — gmail
+- **Who:** Hemant Kumar (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882981233480618986
+- **Summary:** ENG-86326 (Extract Developmental Signals from Meeting Transcripts) moved from Code Review to Ready For QA.
+
+### 2026-12-22 — gmail
+- **Who:** Anirudh Atole (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883894198577279590
+- **Summary:** ENG-92022 (MS Teams transcript short-polling worker and ingestion flow) moved from In Progress to Code Review.
+
+### 2026-12-22 — slack
+- **Who:** Hiten Khuman
+- **Where:** https://betterworks.slack.com/archives/C0ACYVAG5A8/p1797928834696159
+- **Summary:** Listed MS Teams feature flags (ENG-92067, ENG-92068, ENG-92050) plus required existing flags; proposes a cleanup ticket once Phase 1 is rolled out.

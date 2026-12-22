@@ -1221,3 +1221,23 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** JIRA Nudge Bot
 - **Where:** #meetings-nudges (Slack, 2026-12-21 09:30 IST)
 - **Summary:** Meetings board has 15 items needing attention; ENG-89256 (Meetings MCP Phase 1 tiers and DISABLED_TOOLS) is still in progress with Paul Agustin.
+
+### 2026-12-22 — slack
+- **Who:** JIRA Nudge Bot
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1797912031971139
+- **Summary:** #meetings-nudges: 18 items need attention; ENG-89256 still in progress (29 working days, Paul Agustin); several Meetings MCP tools/prompts in Code Review (ENG-91292, 89253, 89254, 91092, 89261, 89251, 91094).
+
+### 2026-12-22 — slack
+- **Who:** Abhishek Punj
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1797866529135689
+- **Summary:** Moved ENG-92393 (MCP Goals tools: argument examples as JSON) to PA.
+
+### 2026-12-22 — slack
+- **Who:** Zendesk tracker
+- **Where:** https://betterworks.slack.com/archives/C03QDA82H/p1797861568700429
+- **Summary:** Zendesk ticket #44216 (MCP support article) solved and added to tracker.
+
+### 2026-12-22 — gmail
+- **Who:** Jira
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1879865210523196639
+- **Summary:** ENG-89357 (Conversation MCP Tools & Prompts epic) story points changed from 20 to 23.
