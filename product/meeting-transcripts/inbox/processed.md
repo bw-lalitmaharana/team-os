@@ -28,3 +28,4 @@
 | 8271C226-31CA-4A8D-A8B7-6CDC400EAAC3 | 2026-12-21T14:05Z | PDP + Career Path Stand Up | no-actions |
 | 6336378C-D985-4278-A3A2-85ED430A3660 | 2026-12-21T15:55Z | App Platform - Weekly Demo | 1 proposal |
 | 9F918099-AB84-4E91-B2DA-DC3A678B558B | 2026-12-22T04:05Z | Data Platform & AI Team - Daily Standup | 1 proposal |
+| 10EA43CC-1A6B-4367-9961-67593C3BB0EE | 2026-12-22T14:07Z | PDP + Career Path Stand Up | 1 proposal |
