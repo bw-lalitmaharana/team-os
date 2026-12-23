@@ -32,3 +32,4 @@
 | 10EA43CC-1A6B-4367-9961-67593C3BB0EE | 2026-12-22T14:07Z | PDP + Career Path Stand Up | 1 proposal |
 | A31B40FD-F2D1-42E5-9602-BFDC4CE0A926 | 2026-12-22T16:01Z | Lalit / Nellie 1:1 | 6 proposals |
 | 1930A1EB-F48E-4272-995C-B14F541EDABC | 2026-12-23T05:09Z | App Platform QA & Product Acceptance | 1 proposal |
+| 01D3E1BD-B0C4-4CBF-94B5-944638928CF0 | 2026-12-23T06:01Z | AI Platform Product Acceptance | 7 proposals |
