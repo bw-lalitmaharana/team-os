@@ -4,10 +4,10 @@ Auto-maintained by `.claude/hooks/index-signals.sh` (PostToolUse on signals/*.md
 
 | Feature | Last touched | Bytes |
 |---|---|---|
-| mcp-internal | 2026-11-25T13:39:59Z | 75238 |
-| empdvt-90-perf-summary | 2026-11-25T13:39:59Z | 26221 |
-| ai-201-meeting-transcripts | 2026-11-25T13:39:59Z | 164976 |
-| dp-76-techwolf | 2026-11-24T02:33:01Z | 8526 |
-| ai-203-adaptive-learning | 2026-11-24T02:33:01Z | 72471 |
-| _unfiled | 2026-11-24T02:33:01Z | 9426 |
-| _low-signal | 2026-11-24T02:33:01Z | 1709 |
+| mcp-internal | 2026-12-23T13:34:45Z | 100140 |
+| empdvt-90-perf-summary | 2026-12-23T13:34:45Z | 31538 |
+| ai-203-adaptive-learning | 2026-12-23T13:34:45Z | 82605 |
+| ai-201-meeting-transcripts | 2026-12-23T13:34:45Z | 185646 |
+| dp-76-techwolf | 2026-12-22T02:32:29Z | 8894 |
+| _unfiled | 2026-12-22T02:32:29Z | 9426 |
+| _low-signal | 2026-12-22T02:32:29Z | 1709 |

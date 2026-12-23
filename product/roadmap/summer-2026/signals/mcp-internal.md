@@ -1241,3 +1241,33 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Jira
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1879865210523196639
 - **Summary:** ENG-89357 (Conversation MCP Tools & Prompts epic) story points changed from 20 to 23.
+
+### 2026-12-23 — slack
+- **Who:** #meetings-nudges bot
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1797998458974639
+- **Summary:** 18 items; ENG-89256 still in progress (30 working days, Paul Agustin); 7 Meetings MCP items in Code Review (ENG-91292, 89253, 89254, 91092, 89261, 89251, 91094).
+
+### 2026-12-23 — slack
+- **Who:** Sudin Maharjan
+- **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1797977075577359
+- **Summary:** Conversation service v0.668.0 deployed, including ENG-92863 MCP reliability fixes (consistent state enum handling, better draft-save errors).
+
+### 2026-12-23 — slack
+- **Who:** Victor Chen
+- **Where:** https://betterworks.slack.com/archives/C01GYVBME90/p1797953127158949?thread_ts=1797455857.281289&cid=C01GYVBME90
+- **Summary:** ENG-92826: MCP reads APIs that still return name and email in Winter; hiding email in APIs in Spring will need a stable identifier.
+
+### 2026-12-23 — gmail
+- **Who:** Nellie LeMonier (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885298057888643045
+- **Summary:** ENG-88115 (MCP Goals draft_my_goals prompt) parent changed ENG-88105 → ENG-92895 (12-22).
+
+### 2026-12-23 — gmail
+- **Who:** Nellie LeMonier (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885298038276343256
+- **Summary:** ENG-88114 (MCP goals_suggest_goals) parent changed ENG-88105 → ENG-92895 (12-22).
+
+### 2026-12-23 — gmail
+- **Who:** Zoom (App Platform QA & Product Acceptance summary, 12-23)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885342401539104102
+- **Summary:** Sanchit Kanwar to try to finish testing the MCP tickets (needed for the Better AI Slack feature), desk-lift and Martha's tickets before the break.

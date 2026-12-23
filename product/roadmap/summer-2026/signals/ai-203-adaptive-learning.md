@@ -731,3 +731,23 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** Zoom AI summary (PDP + Career Path Stand Up, 14 Dec)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1884560869043846624
 - **Summary:** The LLM-engine PRs are merged to main and the Talent API deploy is next. Harikrishnan signs off on 15 Dec and is out from 16 Dec, so the Pluto deploy must finish this week; Danish, Yogendra and Nitish release if Pankaj is away.
+
+### 2026-12-23 — slack
+- **Who:** Pankaj Lohmor
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1797948571288659
+- **Summary:** Shared a spreadsheet of public job and career-ladder data for the post-break career path enhancements.
+
+### 2026-12-23 — slack
+- **Who:** Kate Malcolm, Sriram CS, Nataliia Savenko
+- **Where:** https://betterworks.slack.com/archives/C0BF3S95Y04/p1797949579640459?thread_ts=1797948571.288659&cid=C0BF3S95Y04
+- **Summary:** Spring career path scope tracked in EMPDVT-186 (job architecture variation, 1,000+ role catalogs, semantic skill matching, manager-created paths, email notifications). Sriram wants scope and architecture decided by 3rd week of January; project moves fully to the talent team in January; KTs after shutdown.
+
+### 2026-12-23 — gmail
+- **Who:** Zoom (PDP + Career Path Stand Up summary, 12-22)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885285854963598146
+- **Summary:** Recurring stand-ups cancelled; knowledge transfer in first week of January; Nataliia created a Confluence enablement page (reviewed by Mary and Molly).
+
+### 2026-12-23 — slack
+- **Who:** JIRA Nudge Bot (#eng-releasemgmt)
+- **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1798018549709549
+- **Summary:** Haven v1.4044.0 production release includes ENG-90214 Career Path current-position change (flag ENG-85621_career_path).

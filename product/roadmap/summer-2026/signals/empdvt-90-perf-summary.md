@@ -383,3 +383,8 @@ Bhavesh clarified the over-word-limit ticket doesn't need retries — instead pr
 - **Who:** Ankit Sharma (Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885257076218270533
 - **Summary:** ENG-92317 spike: agent-runtime prototype has sub-agents for performance summary (~60s for one person, single run) and feedback summary (11–20s/person); Better AI only, not offerable over MCP; branch not merged.
+
+### 2026-12-23 — slack
+- **Who:** JIRA Nudge Bot (#eng-releasemgmt)
+- **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1798018549709549
+- **Summary:** Haven v1.4044.0 production release includes ENG-90745 Performance Summary generic-error fix (Hemant Kumar).

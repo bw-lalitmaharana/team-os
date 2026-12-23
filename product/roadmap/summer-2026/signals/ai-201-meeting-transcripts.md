@@ -2054,3 +2054,33 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Hiten Khuman
 - **Where:** https://betterworks.slack.com/archives/C0ACYVAG5A8/p1797928834696159
 - **Summary:** Listed MS Teams feature flags (ENG-92067, ENG-92068, ENG-92050) plus required existing flags; proposes a cleanup ticket once Phase 1 is rolled out.
+
+### 2026-12-23 — slack
+- **Who:** Lalit Maharana
+- **Where:** https://betterworks.slack.com/archives/C0CUWNCFHAR/p1798006589243469
+- **Summary:** Phase 2 update to Misha McPherson and Mary Makris: MS Teams delayed to Jan 19 (Aha updated); Recognition, Feedback and Development goal signals done; Zoom transcript app in early access (~10 seats), not yet public because of Zoom dependencies.
+
+### 2026-12-23 — gmail
+- **Who:** Zoom (Lalit / Nellie 1:1 summary, 12-22)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885292813632602634
+- **Summary:** MS Teams testing moves to after the holidays, about a one-week delay. Teams access uses Graph APIs with an Entra account (no app approval needed); more test users still needed.
+
+### 2026-12-23 — gmail
+- **Who:** Hiten Khuman (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885253853498648177
+- **Summary:** ENG-92088 (12-23): per scrum, no transcript-delay messaging will be shown to end users; wording stays as is. This closes the 12-22 delay-wording proposal (cases 1-4).
+
+### 2026-12-23 — gmail
+- **Who:** Hiten Khuman (Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885165047578589228
+- **Summary:** ENG-92088 moved to On Hold (12-23) while the related backend ticket is reviewed. Comment: Lalit will confirm wording for the error cases.
+
+### 2026-12-23 — slack
+- **Who:** JIRA Nudge Bot (#eng-releasemgmt)
+- **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1798018549709549
+- **Summary:** Haven v1.4016.0 → v1.4044.0 production release includes ENG-92067 MS Teams integration card and auth flow (flag ENG-92067_meetings_teams_transcript_integration).
+
+### 2026-12-23 — slack
+- **Who:** Jira (DM to Lalit)
+- **Where:** https://betterworks.slack.com/archives/D0B1G8KS59U/p1798018704360869
+- **Summary:** ENG-92067 (MS Teams integration card and auth) moved Ready For QA → In QA on 12-23.
