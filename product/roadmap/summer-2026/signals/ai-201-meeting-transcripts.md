@@ -2084,3 +2084,13 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Jira (DM to Lalit)
 - **Where:** https://betterworks.slack.com/archives/D0B1G8KS59U/p1798018704360869
 - **Summary:** ENG-92067 (MS Teams integration card and auth) moved Ready For QA → In QA on 12-23.
+
+### 2026-12-24 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798084844713389
+- **Summary:** MS Teams work: ENG-92022 (short-polling worker, Anirudh Atole) in Code Review with meetings-api #498 open; Hiten Khuman's Haven Teams tickets ENG-92068/92050/92070/92066 in Ready for QA; ENG-91836 (info-message position bug) On Hold.
+
+### 2026-12-24 — gmail
+- **Who:** Anuj Pancholi
+- **Where:** https://mail.google.com/mail/#all/thread-f:1884805525943220978
+- **Summary:** Zoom prod app approval: added a second Zoom contact to the thread, quoting Zoom's earlier go-ahead to submit the application with a note; the message does not say whether it has been resubmitted.

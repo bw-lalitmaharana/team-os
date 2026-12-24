@@ -1271,3 +1271,8 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Zoom (App Platform QA & Product Acceptance summary, 12-23)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885342401539104102
 - **Summary:** Sanchit Kanwar to try to finish testing the MCP tickets (needed for the Better AI Slack feature), desk-lift and Martha's tickets before the break.
+
+### 2026-12-24 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798084844713389
+- **Summary:** ENG-89256 still In Progress (31 working days, Paul Agustin); 7 Meetings MCP items in Code Review (ENG-91292, 89253, 89254, 91092, 89261, 89251, 91094); ENG-89259, 89248, 89257, 90011 in Product Acceptance.
