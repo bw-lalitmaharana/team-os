@@ -37,3 +37,4 @@
 | 74AE05C8-611D-43EC-A2B3-E686FD568ACF | 2026-12-23T06:50Z | Project Plan / Meeting Transcript | 3 proposals |
 | 67BE27C8-AA90-4515-AA5F-AA06C7EE10AF | 2026-12-23T15:09Z | Project Plan / Meeting Transcript | no-source |
 | 14491B51-A43F-432F-B304-E64E4CF356B1 | 2026-12-23T16:08Z | App Platform - Daily Standup (3X per week) | 3 proposals |
+| 873550EA-0926-4A3A-B07A-89683B9EED66 | 2026-12-24T03:36Z | Data Platform & AI Team - Daily Standup | no-source |
