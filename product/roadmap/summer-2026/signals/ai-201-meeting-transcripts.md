@@ -2094,3 +2094,13 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Anuj Pancholi
 - **Where:** https://mail.google.com/mail/#all/thread-f:1884805525943220978
 - **Summary:** Zoom prod app approval: added a second Zoom contact to the thread, quoting Zoom's earlier go-ahead to submit the application with a note; the message does not say whether it has been resubmitted.
+
+### 2026-12-25 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798171218714619
+- **Summary:** MS Teams status unchanged from 12-24: ENG-92022 (short-polling worker) in Code Review with meetings-api #498 and haven #7708 open; ENG-92068/92050/92070/92066 in Ready for QA; ENG-91836 On Hold.
+
+### 2026-12-25 — gmail
+- **Who:** Jira (weekly update to Lalit)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885510627862724517
+- **Summary:** Digest lists a comment by Anirudh Atole on ENG-91836 (about 2 days old) that mentions Lalit with a Meetings Figma link; the preview is cut off before the full question.

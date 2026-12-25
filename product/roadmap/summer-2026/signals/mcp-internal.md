@@ -1276,3 +1276,8 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** JIRA Nudge Bot (meetings-nudges)
 - **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798084844713389
 - **Summary:** ENG-89256 still In Progress (31 working days, Paul Agustin); 7 Meetings MCP items in Code Review (ENG-91292, 89253, 89254, 91092, 89261, 89251, 91094); ENG-89259, 89248, 89257, 90011 in Product Acceptance.
+
+### 2026-12-25 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798171218714619
+- **Summary:** Meetings MCP: ENG-89256 still In Progress (32 working days, Paul Agustin); 7 items still in Code Review (ENG-91292, 89253, 89254, 91092, 89261, 89251, 91094); ENG-89259, 89248, 89257, 90011 still in Product Acceptance.
