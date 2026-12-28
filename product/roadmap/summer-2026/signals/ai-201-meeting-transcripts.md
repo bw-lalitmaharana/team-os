@@ -2104,3 +2104,8 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Jira (weekly update to Lalit)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885510627862724517
 - **Summary:** Digest lists a comment by Anirudh Atole on ENG-91836 (about 2 days old) that mentions Lalit with a Meetings Figma link; the preview is cut off before the full question.
+
+### 2026-12-28 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798430449326219
+- **Summary:** MS Teams work: ENG-92022 (short-polling worker) still in Code Review (meetings-api #498 and haven #7708 open); ENG-92067 In QA; ENG-92068/92050/92070/92066 in Ready for QA; ENG-92088 (transcript states and wording) and ENG-91836 On Hold.
