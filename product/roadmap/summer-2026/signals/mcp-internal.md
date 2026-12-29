@@ -1286,3 +1286,18 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** JIRA Nudge Bot (meetings-nudges)
 - **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798430449326219
 - **Summary:** Meetings MCP: ENG-89256 still In Progress (33 working days, Paul Agustin); 7 items still in Code Review (ENG-91292, 89253, 89254, 91092, 89261, 89251, 91094); ENG-89259, 89248, 89257, 90011 still in Product Acceptance.
+
+### 2026-12-29 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798516829242809
+- **Summary:** Meetings MCP: ENG-89256 still In Progress (34 working days, Paul Agustin); 7 items still in Code Review (ENG-91292, 89253, 89254, 91092, 89261, 89251, 91094); ENG-89259, 89248, 89257, 90011 still in Product Acceptance.
+
+### 2026-12-29 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1881579486470092016
+- **Summary:** ENG-89996 (MCP recognition_manage_recognition) rolled over into Sprint 302 after Sprints 298–301.
+
+### 2026-12-29 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882206151225053918
+- **Summary:** ENG-91443 (MCP recognition_list_hashtags) rolled over into Sprint 302 after Sprints 299–301.

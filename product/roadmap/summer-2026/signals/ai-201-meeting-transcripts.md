@@ -2109,3 +2109,38 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** JIRA Nudge Bot (meetings-nudges)
 - **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798430449326219
 - **Summary:** MS Teams work: ENG-92022 (short-polling worker) still in Code Review (meetings-api #498 and haven #7708 open); ENG-92067 In QA; ENG-92068/92050/92070/92066 in Ready for QA; ENG-92088 (transcript states and wording) and ENG-91836 On Hold.
+
+### 2026-12-29 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798516829242809
+- **Summary:** MS Teams work: ENG-92022 (short-polling worker) still in Code Review (haven #7708 and meetings-api #498 open); ENG-92067 In QA; ENG-92068/92050/92070/92066 in Ready for QA; ENG-92088 (transcript states and wording) and ENG-91836 On Hold.
+
+### 2026-12-29 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1885165047578589228
+- **Summary:** ENG-92088 (MS Teams transcript states, wording and toast messages) rolled over from Sprint 301 into Sprint 302.
+
+### 2026-12-29 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1883894198577279590
+- **Summary:** ENG-92022 (MS Teams transcript short-polling worker) rolled over from Sprint 301 into Sprint 302.
+
+### 2026-12-29 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882813575216937660
+- **Summary:** ENG-91600 (Teams transcript provider in authn-proxy) rolled over into Sprint 302 after Sprints 299–301.
+
+### 2026-12-29 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882813552846277787
+- **Summary:** ENG-91601 (call the Teams provider from meetings-api) rolled over into Sprint 302 after Sprints 299–301.
+
+### 2026-12-29 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882981233480618986
+- **Summary:** ENG-86326 (extract developmental signals from meeting transcripts) rolled over into Sprint 302; previously in Sprints 296 and 299–301.
+
+### 2026-12-29 — gmail
+- **Who:** Eden Owen (via Jira)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1880791610923687514
+- **Summary:** ENG-89633 (reconcile meetings with available transcripts for edge cases) rolled over into Sprint 302 after Sprints 298–301.
