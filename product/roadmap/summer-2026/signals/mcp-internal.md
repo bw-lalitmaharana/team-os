@@ -1301,3 +1301,13 @@ Nellie is researching MCP tool/framework design best practices (context engineer
 - **Who:** Eden Owen (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1882206151225053918
 - **Summary:** ENG-91443 (MCP recognition_list_hashtags) rolled over into Sprint 302 after Sprints 299–301.
+
+### 2026-12-30 — slack
+- **Who:** Akhil Desai
+- **Where:** https://betterworks.slack.com/archives/CELP1R10D/p1798562636028509
+- **Summary:** P1 ENG-92981 (NYU Langone: new managers saw blank review answers after a manager change); initial analysis tied it to policy tightening done for the MCP leakage; fix released and verified for the impacted user on 30 Dec.
+
+### 2026-12-30 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798603212049959
+- **Summary:** ENG-89256 still In Progress (35 working days, Paul Agustin); Code Review includes ENG-91092/89253/89251/89261/89254/91094/91292; Product Acceptance includes ENG-90011/89259/89257/89248.

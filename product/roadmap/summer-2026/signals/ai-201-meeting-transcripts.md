@@ -2144,3 +2144,13 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** Eden Owen (via Jira)
 - **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1880791610923687514
 - **Summary:** ENG-89633 (reconcile meetings with available transcripts for edge cases) rolled over into Sprint 302 after Sprints 298–301.
+
+### 2026-12-30 — gmail
+- **Who:** Nithya Rajan (Zoom)
+- **Where:** https://mail.google.com/mail/#all/thread-f:1884805525943220978
+- **Summary:** Zoom prod app approval: on 29 Dec, Nithya asked Anuj to add the justification under the reported vulnerability and resubmit the application for security review; no reply in the thread yet.
+
+### 2026-12-30 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798603212031209
+- **Summary:** MS Teams transcripts: ENG-92022 still in Code Review (haven #7708, meetings-api #498 open); ENG-92067 In QA (5wd); ENG-92068/92050/92070 (9wd) and ENG-92066 Ready for QA; ENG-92088 and ENG-91836 On Hold.
