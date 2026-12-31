@@ -2154,3 +2154,8 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** JIRA Nudge Bot (meetings-nudges)
 - **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798603212031209
 - **Summary:** MS Teams transcripts: ENG-92022 still in Code Review (haven #7708, meetings-api #498 open); ENG-92067 In QA (5wd); ENG-92068/92050/92070 (9wd) and ENG-92066 Ready for QA; ENG-92088 and ENG-91836 On Hold.
+
+### 2026-12-31 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798689642631119
+- **Summary:** MS Teams transcripts: ENG-92022 still in Code Review (8wd; haven #7708 and meetings-api #498 open); ENG-92067 In QA (6wd); ENG-92066/92068/92070/92050 Ready for QA (10wd); ENG-92088 and ENG-91836 On Hold.
