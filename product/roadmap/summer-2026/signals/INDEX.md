@@ -9,5 +9,3 @@ Auto-maintained by `.claude/hooks/index-signals.sh` (PostToolUse on signals/*.md
 | empdvt-90-perf-summary | 2026-12-31T03:20:36Z | 31538 |
 | dp-76-techwolf | 2026-12-31T03:20:36Z | 8894 |
 | ai-203-adaptive-learning | 2026-12-31T03:20:36Z | 82605 |
-| _unfiled | 2026-12-31T03:20:36Z | 9426 |
-| _low-signal | 2026-12-31T03:20:36Z | 1709 |
