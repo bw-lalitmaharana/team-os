@@ -751,3 +751,8 @@ Team aligned on keeping PDP goals editable with changeable ownership, and decide
 - **Who:** JIRA Nudge Bot (#eng-releasemgmt)
 - **Where:** https://betterworks.slack.com/archives/C43EBBLCV/p1798018549709549
 - **Summary:** Haven v1.4044.0 production release includes ENG-90214 Career Path current-position change (flag ENG-85621_career_path).
+
+### 2027-01-01 — slack
+- **Who:** Sriram CS
+- **Where:** https://betterworks.slack.com/archives/G012YC7KJG7/p1798763400134559
+- **Summary:** New Year note to #betterworks_india lists PDP and Career Path among the marquee features delivered in 2026 (no new decision or action).

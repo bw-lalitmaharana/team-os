@@ -2159,3 +2159,13 @@ Hiten and Lalit walked Mary, Nellie, Harshini, Tejas, and Sagar through the AI m
 - **Who:** JIRA Nudge Bot (meetings-nudges)
 - **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798689642631119
 - **Summary:** MS Teams transcripts: ENG-92022 still in Code Review (8wd; haven #7708 and meetings-api #498 open); ENG-92067 In QA (6wd); ENG-92066/92068/92070/92050 Ready for QA (10wd); ENG-92088 and ENG-91836 On Hold.
+
+### 2027-01-01 — slack
+- **Who:** JIRA Nudge Bot (meetings-nudges)
+- **Where:** https://betterworks.slack.com/archives/C0CB72D60Q2/p1798776020333309
+- **Summary:** MS Teams transcripts: ENG-92022 still in Code Review (9wd; haven #7708 and meetings-api #498 open); ENG-92067 In QA (7wd); ENG-92066/92068/92070/92050 Ready for QA (11wd); ENG-92088 and ENG-91836 On Hold.
+
+### 2027-01-01 — gmail
+- **Who:** Hiten Khuman (via Jira weekly update)
+- **Where:** https://mail.google.com/mail/?authuser=lalit.maharana@betterworks.com#all/thread-f:1886144443625531707
+- **Summary:** Digest surfaces an older ENG-92088 comment (about 8 days old): as confirmed on that day's scrum call, no transcript-delay items will be shown to end users and "everything will remain as it is" (preview is truncated).
